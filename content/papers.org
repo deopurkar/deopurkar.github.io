@@ -60,9 +60,9 @@ This is an exposition of two talks I gave (online) at the /Year long Trimester P
 
 * The Thurston compactification of the stability manifold of a generic analytic K3 surface :paper:
 :PROPERTIES:
-:where:  Mathematical Research Letters (accepted)
+:where:  Mathematical Research Letters 
 :when:     2026
-:links: [[file:papers/CompStabGenK3.pdf][pdf]], [[https://github.com/deopurkar/CompStabGenK3][repository]]
+:links: [[file:papers/CompStabGenK3.pdf][pdf]], [[https://github.com/deopurkar/CompStabGenK3][repository]], [[https://intlpress.com/JDetail/2066528793641791489][journal]]
 :ID:       991da63b-3869-43c6-ae34-3cfb65a88e1e
 :END:
 
@@ -132,6 +132,22 @@ The idea is simple: resolve the rational map from the projective space of \(2 \t
 
 I knew basically how this was going to work before I went on parental leave.  This was the first project I finished when I came back to work.  
 
+* A universal formula for counting cubic surfaces                     :paper:
+:PROPERTIES:
+:with:     [[anandpatel:][Anand Patel]], [[dennistseng:][Dennis Tseng]]
+:where:  Algebraic Geometry
+:when:     2026
+:links: [[file:papers/countingcubics.pdf][pdf]], [[https://arxiv.org/abs/2109.12672][arxiv]], [[https://api.algebraicgeometry.nl/Article/21569/2026-3-012.pdf][journal]]
+:ID:       aa908035-6504-4bd7-8a1d-aecf14f07383
+:END:
+#+begin_abstract
+Using equivariant geometry, we find a universal formula that computes the number of times a general cubic surface arises in a family. As applications, we show that the PGL(4) orbit closure of a generic cubic surface has degree 96120, and that a general cubic surface arises 42120 times as a hyperplane section of a general cubic 3-fold.
+#+end_abstract
+
+The question of finding the degree of the orbit of a cubic surface had been open for a while;  it is one of the "[[https://arxiv.org/abs/1912.07347][Twenty-seven questions about the cubic surface]]" by Sturfels and Ranestad.  Counterintuitively, solving the harder problem (finding the equivariant degree) turns out to be easier!  I do not know any other solution that circumvents equivariant geometry.
+
+This project convinced me that one should be looking for answers to enumerative questions on non-separated moduli stacks!    
+
 * Orbits of linear series on the projective line                      :paper:
 :PROPERTIES:
 :with:     [[anandpatel:][Anand Patel]]
@@ -145,22 +161,6 @@ We compute the equivariant fundamental class of the orbit closure of a linear se
 #+end_abstract
 
 What's fun here is finding a class on the equivariant Grassmannian, instead of the more usual projective space.  This involves pinning down equivariant vector bundles instead of just line bundles.  We had a sketch of this in the week Anand P. visited me at ICERM in 2022.  Afterwards, I came up with a horribly complicated argument for identifying the equivariant vector bundles.  But the answer turned out to be so simple that there had to be a better way.  And there was (it's in the paper)! 
-
-* A universal formula for counting cubic surfaces                     :paper:
-:PROPERTIES:
-:with:     [[anandpatel:][Anand Patel]], [[dennistseng:][Dennis Tseng]]
-:where:  Algebraic Geometry
-:when:     2024
-:links: [[file:papers/countingcubics.pdf][pdf]], [[https://arxiv.org/abs/2109.12672][arxiv]]
-:ID:       aa908035-6504-4bd7-8a1d-aecf14f07383
-:END:
-#+begin_abstract
-Using equivariant geometry, we find a universal formula that computes the number of times a general cubic surface arises in a family. As applications, we show that the PGL(4) orbit closure of a generic cubic surface has degree 96120, and that a general cubic surface arises 42120 times as a hyperplane section of a general cubic 3-fold.
-#+end_abstract
-
-The question of finding the degree of the orbit of a cubic surface had been open for a while;  it is one of the "[[https://arxiv.org/abs/1912.07347][Twenty-seven questions about the cubic surface]]" by Sturfels and Ranestad.  Counterintuitively, solving the harder problem (finding the equivariant degree) turns out to be easier!  I do not know any other solution that circumvents equivariant geometry.
-
-This project convinced me that one should be looking for answers to enumerative questions on non-separated moduli stacks!    
 
 * Spherical objects and stability conditions on 2-Calabi--Yau quiver categories :paper:
 :PROPERTIES:
