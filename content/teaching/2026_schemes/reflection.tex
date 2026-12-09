@@ -1,0 +1,213 @@
+% Created 2026-12-09 Wed 11:48
+% Intended LaTeX compiler: pdflatex
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{capt-of}
+\usepackage{hyperref}
+\author{Anand Deopurkar}
+\date{\today}
+\title{Teaching \emph{Schemes} as a first course in \emph{Algebraic geometry}}
+\hypersetup{
+ pdfauthor={Anand Deopurkar},
+ pdftitle={Teaching \emph{Schemes} as a first course in \emph{Algebraic geometry}},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={Emacs 31.1 (Org mode 9.8-pre)},
+ pdflang={English}}
+\begin{document}
+
+\maketitle
+In the second semester of 2026, I taught \emph{Schemes} as a first course in algebraic geometry to a cohort of 15 bright advanced undergraduate and masters students at ANU.  It was an experiment; I think a successful one; and I would do it again. I enjoyed it immensely. 
+
+Here are my reflections on the various choices I made.  See the \href{index.org}{course page} for details about the structure of the course.  The pre-requisites were a course in differential geometry and a course in algebra (rings, fields, Galois theory).
+This course was not a pre-requisite for any other course.
+\section{Schemes (as opposed to varieties)}
+\label{sec:org1b4421b}
+A traditional first course in algebraic geometry would develop the theory of varieties over an algebraically closed field, most likely the complex numbers.
+A second course would use this as raw material to motivate and build the theory of schemes.
+Is it wise to dispense with the first course?
+The standard wisdom is ``No''.
+For example, the book I followed (Eisenbud and Harris's \emph{Geometry of Schemes}) assumes that the reader knows about varieties over the complex numbers.
+
+I believe in the standard wisdom.
+I think it is difficult to go wrong with a varieties followed by schemes approach.
+There is a very real risk that the schemes-first approach will either bore the students or scare them away.
+
+Yet, I decided to play with fire.
+I had my reasons, and most of them were substantiated.
+Here they are, in no particular order.
+
+\begin{enumerate}
+\item \textbf{Personal taste}.  I, like most algebraic geometers of my generation, think in the language of schemes.  Talking about varieties without the language of schemes feels alien to me.  I would much rather teach in my native language than an alien language.
+
+\item \textbf{Examples}.  You can make the theory of schemes come alive with a much broader class of examples than the theory of varieties.  This is especially true for toy, pedagogical examples.   
+
+For example, take the Zariski topology.
+What are the interesting toy examples with varieties: points, disjoint unions of points (if your definition allows it), the affine line, the affine space, algebraic sub-spaces of the affine space.
+In the land of schemes, you have all these examples, but also \(\operatorname{Spec} \mathbf{Z}\), \(\operatorname{Spec} \mathbf{Z}/n \mathbf{Z}\), more arithmetic examples like \(\operatorname{Spec} \mathbf{Z}[i]\), non-reduced examples like \(\operatorname{Spec} \mathbf{C}[t]/t^n\), or more off-the-beaten-path examples like the spectrum of the ring of continuous functions.
+
+Notice that the latter examples come from \emph{more familiar objects}. 
+Few students will have seen an interesting algebraic variety.
+But everyone will have seen \(\mathbf{Z}\) and \(\mathbf{Z}[i]\) and \(\mathbf{Z}/ 6 \mathbf{Z}\) and the ring of continuous functions.
+So the examples feel less contrived.
+In fact, the examples are not new at all---the students learn \emph{new ways to view objects that were already interesting} to them.
+
+\item \textbf{Broadly applicable ideas}.  The ideas that go into the definition of a scheme (and also the subsequent theory) have broad applicability.  They make sense and apply to many situations beyond algebraic geometry.  Many of these ideas articulate a pattern that the students have already seen.
+As a result, we can \emph{draw intuition from a much broader range of disciplines}.
+
+Examples:
+
+\begin{description}
+\item[{Sheaves}] everyone has seen them before and they will continue to see them; now they can recognise them by name.
+\item[{locally ringed spaces (space + sheaf of functions)}] same as above.  Subsumes topological spaces, manifolds (real and complex), and really seems like an articulation of a pre-existing pattern rather than a new definition.
+\item[{\(\mathcal{O}_X\)-modules}] the \(\mathcal{O}_X\) does not have to be the structure sheaf of a scheme; it could be the sheaf of analytic functions on a manifold.  Then the sheaf of differential forms is an \(\mathcal{O}_X\)-module.  In fact, this is great motivation for the (algebraic) notion of a module over a ring.  The usual motivation---just like a vector space, but over a ring---seems sterile!
+\end{description}
+
+\item \textbf{New ways of thinking}.  Schemes really shine in the way they bring geometric reasoning into algebra and arithmetic.  It is unbelievably gratifying to watch the students learn to ``see'' the algebra and acquire the superpower to reason about rings and modules by drawing doodles!  
+
+Formally speaking, this translation between algebra and geometry is a sequence of tautologies.  It is easy to erase all traces of the doodling and present a completely algebraic argument.  But psychologically, it is revolutionary.
+For example, everyone's eyes lit up when the saw the Chinese remainder theorem like this:
+\begin{center}
+\includegraphics[width=.9\linewidth]{assets/Schemes_(as_opposed_to_varieties)/2026-12-09_09-48-57_screenshot.png}
+\end{center}
+\end{enumerate}
+
+There are also many downsides.  In no particular order:
+
+\begin{enumerate}
+\item \textbf{Nilpotents are inconvenient}.  The main reason has nothing to do with the algebraic complications.  It has to do with the fact that algebra becomes \emph{essential} to doing geometry.  Because of possible nilpotents, a function is not determined by its value on points.  That is, the structure sheaf is not a subsheaf of the sheaf of functions.  It needs to be carried around separately.  This adds significant conceptual overhead.  
+
+For example, with varieties, a morphism \(\phi \colon X \to Y\) \emph{is} a map on the underlying sets \(X \to Y\) satisfying some properties.  With schemes, this is \emph{not} the case; one has to \emph{specify} the pull-back map on the structure sheaf in addition to the map on points.  The pull-back map is a homomorphism of rings, which is an algebraic object.  This is what I mean by algebra becomes essential.
+
+I could have chosen to work only with reduced schemes.
+This would have alleviated some of the concerns above.
+But then we would have lost pictures like these, which would have been a shame:
+   \begin{center}
+\includegraphics[width=.9\linewidth]{assets/Schemes_(as_opposed_to_varieties)/2026-12-09_10-12-52_screenshot.png}
+\end{center}
+
+\item \textbf{There is a risk of losing the geometry}.
+It is not just that algebra is \emph{essential} in the foundational constructions in schemes, it is also \emph{sufficient}.
+For example, an underlying map of (affine) schemes is determined by the map on rings.
+As a result, algebra becomes not just essential, but primary.
+Geometry takes a back-seat.  
+
+One way to elevate geometry to its proper place is to move beyond affine schemes as soon as possible, for example, by introducing projective schemes.
+But even here, it is easy to remain in the trappings of algebra by developing them using graded rings (which is standard).
+I avoided this on purpose.
+I gave a gritty definition of the projective space by explicitly gluing affine spaces.
+This is technically inelegant, but no student had any psychological difficulty with it, probably because the idea of transition maps and atlases is so ubiquitous.
+
+Nevertheless, it is painful to define morphisms using atlases (and no one does it that way in the real world).
+The way we do (global) geometry with projective schemes is using line bundles and linear series.
+I spent a lot of time with line bundles, and locally free sheaves more generally.
+We reached a point where we could say ``consider the map \(\mathbf{P}^1 \to \mathbf{P}^2\) defined by the sections \(X^{2}, XY, Y^{2}\)  of \(\mathcal{O}(2)\)''.
+We constructed the Segre and Veronese maps in this way, for example---but for most of the students, deciphering the sentence involved significant conceptual overhead.
+Also, I often just did these things in the simplest non-trivial examples like \(\mathbf{P}^1\) or \(\mathbf{P}^1 \times \mathbf{P}^1\).  
+I think that was wise.
+
+\item \textbf{Non-closed points are a pain}.  The non-closed points with their Zariski topology is cute for small examples like \(\operatorname{Spec} \mathbf{Z}\) or \(\mathbf{Spec} k[t]\), but as soon as you see some real varieties, it can become overwhelming.  It takes some experience to learn when to take the non-closed points seriously, and when to let them fade away in the background.  For example, I do not let the non-closed points clutter by mental picture of \(\operatorname{Spec} \mathbf{C}[x,y]\), but I would be a fool to ignore them in \(\operatorname{Spec} \mathbf{C}[x,y]_{(x,y)}\).  To a student, this difference is not at all obvious!     
+
+It is important (and not easy) to move away from the meaning of ``point'' as an element of the underlying topological space (i.e. a prime ideal in some ring) to ``point'' as a morphism from \(\operatorname{Spec} k\) for a field \(k\), even algebraically closed (``a geometric point'').
+I introduced ``points'' and ``geometric points'' in the later sense early on.
+I would spend even more time on them, talking at length about when it is enough to only look at (geometric) points.
+For example, are two functions equal if they are equal on all (geometric) points?
+Is a sheaf zero if its pull-back to all (geometric) points is zero?
+The hope is that through these questions, the students get a sense of when it is safe to ignore the non-closed points, and when it is not.
+
+Undoubtedly, the notion of a point as a morphism \(\operatorname{Spec} k \to X\) is more fundamental than as an element of the underlying topological space.
+It is tempting to take this to an extreme and dispense with the underlying topological space altogether, and develop the theory of schemes as functors.
+And indeed, some of the major milestones in the class were functorial descriptions of morphisms (to affine schemes and to projective space).
+But I decided against this approach for two reasons:
+\begin{enumerate}
+\item No one can ``draw'' a functor.  There is real value in seeing \(\operatorname{Spec} \mathbf{C}[ [ t ] ]\) with its generic point hovering over the special point, or even \(\operatorname{Spec} \mathbf{Z}\) with its generic point hovering over all the special points.  If \(\operatorname{Spec} \mathbf{Z}\) to you is a functor (and in this case, it is the \emph{trivial} functor), then you lose this picture.
+\item Categories and functors are too seductive.  It is too easy for the students to be lured by the sirens.
+\end{enumerate}
+\end{enumerate}
+\section{Lots of examples}
+\label{sec:orgf0b20f9}
+I wanted to make the class grounded in examples.
+My first lecture was literally a series of examples, before giving a single definition.
+The examples were:
+\begin{itemize}
+\item affine space
+\item affine schemes
+\item projective space
+\item projective schemes
+\item the tautological line bundle on projective space
+\item \(\operatorname{GL}_n\), other group schemes
+\item examples of morphisms and isomorphisms
+\item arithmetic schemes like \(\operatorname{Spec} \mathbf{Z}\) and \(\operatorname{Spec} \mathbf{Z}[i]\)
+\item geometric points of (arithmetic) schemes
+\end{itemize}
+
+But how can you give an example of a scheme without defining a scheme?  My algebra professor used to say ``When I teach my son what is a spoon, I don't define a spoon.  I just show him a bunch of spoons and he figures it out.''  I think there is a lot of truth to this.
+
+The goal of the class, essentially, was to learn enough language so that we could describe all the examples above (and more) in that language.
+\section{Giving up on comprehensiveness}
+\label{sec:org733d2c6}
+This course was not meant to be a systematic development of scheme theory.
+That is, it is not a substitute for reading and working through Hartshorne (or EGA or The rising sea).
+Declaring this out loud freed me from the need to ``cover'' any particular topic.
+In particular, I completely skipped
+\begin{itemize}
+\item irreducibility, irreducible components,
+\item dimension theory,
+\item separatedness and properness, any discussion of the diagonal,
+\item divisors,
+\item quasi-coherent or coherent sheaves.
+\end{itemize}
+
+Then what did I do?  
+\begin{itemize}
+\item Sheaves
+\item Ringed spaces
+\item Affine schemes (including localisation)
+\item Projective space (explicit gluing)
+\item Morphisms of schemes (affine and non-affine)
+\item Line bundles and morphisms to \(\mathbf{P}^n\)
+\item Locally free sheaves, transition functions
+\item Cech cohomology (of \(\mathcal{O}_X^{\times}\)) and the Picard group
+\item Fiber products (including tensor product)
+\item Pull-backs of line bundles and locally free sheaves
+\item Homs and tensor products
+\item Line bundles on projective space and their global sections.
+\end{itemize}
+
+As you can see, I spent a lot of time on line bundles, and almost no time on divisors.
+This is not very traditional, but intentional.  
+I believe line bundles (and linear systems) are more fundamental than divisors.
+I also spent a lot of time on locally free sheaves but not quasi-coherent or coherent sheaves.
+This was also intentional.
+Quasi-coherence is subtle; local free-ness is not.
+Quasi-coherence is niche; local free-ness is not.
+Quasi-coherence is algebraic; local free-ness is geometric.
+For example, describing a locally free sheaf is providing transition functions.  
+They arise everywhere in geometry, and we spent a lot of time playing with them (time well-spent).
+In hindsight, I see that the choices above were motivated by trying to escape from the trappings of algebra, and move more into the realm of geometry.
+\section{What I would cut/streamline/add}
+\label{sec:org7438df0}
+
+To my surprise, localisation and tensor product of rings went quickly and smoothly.
+
+On the other hand, the basic constructions with \(\mathcal{O}_X\)-modules (hom, tensor, pull-back) took a long time!
+It would be good to streamline this part.
+These constructions (for locally free sheaves) should not be terribly taxing.
+
+It would be nice to include some of the following:
+\begin{itemize}
+\item Some ``real'' geometry involving even moderately complicated varieties (conics or cubics).
+\item Valuative criteria (using DVRs), and how maps from DVRs allow us to take limits in algebraic geometry.
+\item A proof that \(\operatorname{Spec}\) of a UFD has trivial Picard group.
+It has an elementary geometric proof using Cech cocycle computations.
+\item Grassmannians
+\end{itemize}
+\end{document}

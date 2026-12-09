@@ -66,6 +66,15 @@
 :ARCHIVE_OLPATH: now
 :ARCHIVE_CATEGORY: index
 :END:
+** 2026-12 December
+*** 2026-12-09 Wednesday
+**** In June 2026, I gave a talk at UNSW on [[id:a8e0a34d-8c7f-401c-8787-7d14ac4b8a0b][the enumerative geometry of projection and ramification]].
+:PROPERTIES:
+:ARCHIVE_TIME: 2026-12-09 Wed 13:22
+:ARCHIVE_FILE: ~/website/content/index.org
+:ARCHIVE_OLPATH: now
+:ARCHIVE_CATEGORY: index
+:END:
 
 * 2025
 :PROPERTIES:
