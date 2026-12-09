@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2026-12-09 Wed 13:26 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Teaching /Schemes/ as a first course in algebraic geometry</title>
+<meta name="author" content="Anand Deopurkar" />
+<meta name="generator" content="Org Mode" />
+<link rel="stylesheet" href="/css/main.css"><script src="/js/collapsibility.js"></script>
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<h1 class="title">Teaching <i>Schemes</i> as a first course in algebraic geometry</h1>
+<div class="properties" id="orgb68d706">
+
+</div>
+
+<p>
+In the second semester of 2026, I taught <i>Schemes</i> as a first course in algebraic geometry to a cohort of 15 bright advanced undergraduate and masters students at ANU.  It was an experiment; I think a successful one; and I would do it again. I enjoyed it immensely. 
+</p>
+
+<p>
+Here are my reflections on the various choices I made.  See the <a href="index.html#ID-ac782433-5dc9-49be-9b35-14d4aa7d1081">course page</a> for details about the structure of the course.  The pre-requisites were a course in differential geometry and a course in algebra (rings, fields, Galois theory).
+This course was not a pre-requisite for any other course.
+</p>
+<div id="outline-container-org716e805" class="outline-2">
+<h2 id="org716e805">Schemes (as opposed to varieties)</h2>
+<div class="outline-text-2" id="text-org716e805">
+<p>
+A traditional first course in algebraic geometry would develop the theory of varieties over an algebraically closed field, most likely the complex numbers.
+A second course would use this as raw material to motivate and build the theory of schemes.
+Is it wise to dispense with the first course?
+The standard wisdom is &ldquo;No&rdquo;.
+For example, the book I followed (Eisenbud and Harris&rsquo;s <i>The Geometry of Schemes</i>) assumes that the reader knows about varieties over the complex numbers.
+</p>
+
+<p>
+I believe in the standard wisdom.
+I think it is difficult to go wrong with a varieties followed by schemes approach.
+There is a very real risk that the schemes-first approach will either bore the students or scare them away.
+</p>
+
+<p>
+Yet, I decided to play with fire.
+I had my reasons, and most of them were substantiated.
+Here they are, in no particular order.
+</p>
+
+<ol class="org-ol">
+<li><b>Personal taste</b>.  I, like most algebraic geometers of my generation, think in the language of schemes.  Talking about varieties without the language of schemes feels alien to me.  I would much rather teach in my native language than an alien language.</li>
+
+<li><p>
+<b>Examples</b>.  You can make the theory of schemes come alive with a much broader class of examples than the theory of varieties.  This is especially true for toy, pedagogical examples.   
+</p>
+
+<p>
+For example, take the Zariski topology.
+What are the interesting toy examples with varieties: points, disjoint unions of points (if your definition allows it), the affine line, the affine space, algebraic sub-spaces of the affine space.
+In the land of schemes, you have all these examples, but also \(\operatorname{Spec} \mathbf{Z}\), \(\operatorname{Spec} \mathbf{Z}/n \mathbf{Z}\), more arithmetic examples like \(\operatorname{Spec} \mathbf{Z}[i]\), non-reduced examples like \(\operatorname{Spec} \mathbf{C}[t]/t^n\), or more off-the-beaten-path examples like the spectrum of the ring of continuous functions.
+</p>
+
+<p>
+Notice that the latter examples come from <i>more familiar objects</i>. 
+Few students will have seen an interesting algebraic variety.
+But everyone will have seen \(\mathbf{Z}\) and \(\mathbf{Z}[i]\) and \(\mathbf{Z}/ 6 \mathbf{Z}\) and the ring of continuous functions.
+So the examples feel less contrived.
+In fact, the examples are not new at all&mdash;the students learn <i>new ways to view objects that were already interesting</i> to them.
+</p></li>
+
+<li><p>
+<b>Broadly applicable ideas</b>.  The ideas that go into the definition of a scheme (and also the subsequent theory) have broad applicability.  They make sense and apply to many situations beyond algebraic geometry.  Many of these ideas articulate a pattern that the students have already seen.
+As a result, we can <i>draw intuition from a much broader range of disciplines</i>.
+</p>
+
+<p>
+Examples:
+</p>
+
+<dl class="org-dl">
+<dt>Sheaves</dt><dd>everyone has seen them before and they will continue to see them; now they can recognise them by name.</dd>
+<dt>locally ringed spaces (space + sheaf of functions)</dt><dd>same as above.  Subsumes topological spaces, manifolds (real and complex), and really seems like an articulation of a pre-existing pattern rather than a new definition.</dd>
+<dt>\(\mathcal{O}_X\)-modules</dt><dd>the \(\mathcal{O}_X\) does not have to be the structure sheaf of a scheme; it could be the sheaf of analytic functions on a manifold.  Then the sheaf of differential forms is an \(\mathcal{O}_X\)-module.  In fact, this is great motivation for the (algebraic) notion of a module over a ring.  The usual motivation&mdash;just like a vector space, but over a ring&mdash;seems sterile!</dd>
+</dl></li>
+
+<li><p>
+<b>New ways of thinking</b>.  Schemes really shine in the way they bring geometric reasoning into algebra and arithmetic.  It is unbelievably gratifying to watch the students learn to &ldquo;see&rdquo; the algebra and acquire the superpower to reason about rings and modules by drawing doodles!  
+</p>
+
+<p>
+Formally speaking, this translation between algebra and geometry is a sequence of tautologies.  It is easy to erase all traces of the doodling and present a completely algebraic argument.  But psychologically, it is revolutionary.
+For example, everyone&rsquo;s eyes lit up when the saw the Chinese remainder theorem like this:
+<img src="assets/Schemes_(as_opposed_to_varieties)/2026-12-09_09-48-57_screenshot.png" alt="2026-12-09_09-48-57_screenshot.png" />
+</p></li>
+</ol>
+
+<p>
+There are also many downsides.  In no particular order:
+</p>
+
+<ol class="org-ol">
+<li><p>
+<b>Nilpotents are inconvenient</b>.  The main reason has nothing to do with the algebraic complications.  It has to do with the fact that algebra becomes <i>essential</i> to doing geometry.  Because of possible nilpotents, a function is not determined by its value on points.  That is, the structure sheaf is not a subsheaf of the sheaf of functions.  It needs to be carried around separately.  This adds significant conceptual overhead.  
+</p>
+
+<p>
+For example, with varieties, a morphism \(\phi \colon X \to Y\) <i>is</i> a map on the underlying sets \(X \to Y\) satisfying some properties.  With schemes, this is <i>not</i> the case; one has to <i>specify</i> the pull-back map on the structure sheaf in addition to the map on points.  The pull-back map is a homomorphism of rings, which is an algebraic object.  This is what I mean by algebra becomes essential.
+</p>
+
+<p>
+I could have chosen to work only with reduced schemes.
+This would have alleviated some of the concerns above.
+But then we would have lost pictures like these, which would have been a shame:
+   <img src="assets/Schemes_(as_opposed_to_varieties)/2026-12-09_10-12-52_screenshot.png" alt="2026-12-09_10-12-52_screenshot.png" />
+</p></li>
+
+<li><p>
+<b>There is a risk of losing the geometry</b>.
+It is not just that algebra is <i>essential</i> in the foundational constructions in schemes, it is also <i>sufficient</i>.
+For example, an underlying map of (affine) schemes is determined by the map on rings.
+As a result, algebra becomes not just essential, but primary.
+Geometry takes a back-seat.  
+</p>
+
+<p>
+One way to elevate geometry to its proper place is to move beyond affine schemes as soon as possible, for example, by introducing projective schemes.
+But even here, it is easy to remain in the trappings of algebra by developing them using graded rings (which is standard).
+I avoided this on purpose.
+I gave a gritty definition of the projective space by explicitly gluing affine spaces.
+This is technically inelegant, but no student had any psychological difficulty with it, probably because the idea of transition maps and atlases is so ubiquitous.
+</p>
+
+<p>
+Nevertheless, it is painful to define morphisms using atlases (and no one does it that way in the real world).
+The way we do (global) geometry with projective schemes is using line bundles and linear series.
+I spent a lot of time with line bundles, and locally free sheaves more generally.
+We reached a point where we could say &ldquo;consider the map \(\mathbf{P}^1 \to \mathbf{P}^2\) defined by the sections \(X^{2}, XY, Y^{2}\)  of \(\mathcal{O}(2)\)&rdquo;.
+We constructed the Segre and Veronese maps in this way, for example&mdash;but for most of the students, deciphering this kind of description involved significant conceptual overhead.
+They were not native speakers (yet).
+</p>
+
+<p>
+Also, I often just worked with the simplest non-trivial examples like \(\mathbf{P}^1\) or \(\mathbf{P}^1 \times \mathbf{P}^1\).  
+I think that was wise.
+</p></li>
+
+<li><p>
+<b>Non-closed points are a pain</b>.  The non-closed points with their Zariski topology are cute for small examples like \(\operatorname{Spec} \mathbf{Z}\) or \(\mathbf{Spec} k[t]\), but as soon as you see some real varieties, it can become overwhelming.  It takes some experience to learn when to take the non-closed points seriously, and when to let them fade away in the background.  For example, I would not clutter my mental picture of \(\operatorname{Spec} \mathbf{C}[x,y]\) by imagining non-closed points, but I would be a fool to ignore them in \(\operatorname{Spec} \mathbf{C}[x,y]_{(x,y)}\).  To a student, this difference is not at all obvious!     
+</p>
+
+<p>
+It is important (and not easy) to move away from the meaning of &ldquo;point&rdquo; as an element of the underlying topological space (i.e. a prime ideal in some ring) to &ldquo;point&rdquo; as a morphism from \(\operatorname{Spec} k\) for a field \(k\), even algebraically closed (&ldquo;a geometric point&rdquo;).
+I introduced &ldquo;points&rdquo; and &ldquo;geometric points&rdquo; in the later sense early on.
+I would spend even more time on them, talking at length about when it is enough to only look at (geometric) points.
+For example, are two functions equal if they are equal on all (geometric) points?
+Is a sheaf zero if its pull-back to all (geometric) points is zero?
+The hope is that through these questions, the students get a sense of when it is safe to ignore the non-closed points, and when it is not.
+</p>
+
+<p>
+Undoubtedly, the notion of a point as a morphism \(\operatorname{Spec} k \to X\) is more fundamental than as an element of the underlying topological space.
+It is tempting to take this to an extreme and dispense with the underlying topological space altogether, and develop the theory of schemes as functors.
+And indeed, some of the major milestones in the class were functorial descriptions of morphisms (to affine schemes and to projective space).
+But I decided against this approach for two reasons:
+</p>
+<ol class="org-ol">
+<li>No one can &ldquo;draw&rdquo; a functor.  There is real value in seeing \(\operatorname{Spec} \mathbf{C}[ [ t ] ]\) with its generic point hovering over the special point, or even \(\operatorname{Spec} \mathbf{Z}\) with its generic point hovering over all the special points.  If \(\operatorname{Spec} \mathbf{Z}\) to you is a functor (and in this case, it is the <i>trivial</i> functor), then you lose this picture.</li>
+<li>Categories and functors are too seductive.  It is too easy for the students to be lured by the sirens.</li>
+</ol></li>
+</ol>
+</div>
+</div>
+<div id="outline-container-org1815fdf" class="outline-2">
+<h2 id="org1815fdf">Lots of examples</h2>
+<div class="outline-text-2" id="text-org1815fdf">
+<p>
+I wanted to make the class grounded in examples.
+My first lecture was literally a series of examples, before giving a single definition.
+The examples were:
+</p>
+<ul class="org-ul">
+<li>affine space</li>
+<li>affine schemes</li>
+<li>projective space</li>
+<li>projective schemes</li>
+<li>the tautological line bundle on projective space</li>
+<li>\(\operatorname{GL}_n\), other group schemes</li>
+<li>examples of morphisms and isomorphisms</li>
+<li>arithmetic schemes like \(\operatorname{Spec} \mathbf{Z}\) and \(\operatorname{Spec} \mathbf{Z}[i]\)</li>
+<li>geometric points of (arithmetic) schemes</li>
+</ul>
+
+<p>
+But how can you give an example of a scheme without defining a scheme?  My algebra professor used to say &ldquo;When I teach my son what is a spoon, I don&rsquo;t define a spoon.  I just show him a bunch of spoons and he figures it out.&rdquo;  I think there is a lot of truth to this.
+</p>
+
+<p>
+  The goal of the class, essentially, was to learn enough language so that we could describe all the examples above (and more) in that language.
+But it would have been a mistake to hold off the examples for the want of the language.
+</p>
+</div>
+</div>
+<div id="outline-container-orgc37076e" class="outline-2">
+<h2 id="orgc37076e">Giving up on comprehensiveness</h2>
+<div class="outline-text-2" id="text-orgc37076e">
+<p>
+This course was not meant to be a systematic development of scheme theory.
+That is, it was not a substitute for reading and working through Hartshorne (or EGA or The rising sea).
+Declaring this out loud freed me from the need to &ldquo;cover&rdquo; any particular topic.
+In particular, I completely skipped
+</p>
+<ul class="org-ul">
+<li>irreducibility, irreducible components,</li>
+<li>dimension theory,</li>
+<li>separatedness and properness, any discussion of the diagonal,</li>
+<li>divisors,</li>
+<li>quasi-coherent or coherent sheaves.</li>
+</ul>
+
+<p>
+Then what did I do?  
+</p>
+<ul class="org-ul">
+<li>Sheaves</li>
+<li>Ringed spaces</li>
+<li>Affine schemes (including localisation)</li>
+<li>Projective space (explicit gluing)</li>
+<li>Morphisms of schemes (affine and non-affine)</li>
+<li>Line bundles and morphisms to \(\mathbf{P}^n\)</li>
+<li>Locally free sheaves, transition functions</li>
+<li>Cech cohomology (of \(\mathcal{O}_X^{\times}\)) and the Picard group</li>
+<li>Fiber products (including tensor product)</li>
+<li>Pull-backs of line bundles and locally free sheaves</li>
+<li>Homs and tensor products</li>
+<li>Line bundles on projective space and their global sections.</li>
+</ul>
+
+<p>
+As you can see, I spent a lot of time on line bundles, and almost no time on divisors.
+This is not very traditional, but intentional.  
+I believe line bundles (and linear systems) are more fundamental than divisors (I think Ravi Vakil agrees, so I am in good company).
+I also spent a lot of time on locally free sheaves but not quasi-coherent or coherent sheaves.
+This was also intentional.
+Quasi-coherence is subtle; local free-ness is not.
+Quasi-coherence is niche; local free-ness is not.
+Quasi-coherence is algebraic; local free-ness is geometric.
+For example, describing a locally free sheaf is providing transition functions.  
+They arise everywhere in geometry, and we spent a lot of time playing with them (time well-spent).
+In hindsight, I see that the choices above were motivated by trying to escape the trappings of algebra, and move more into the realm of geometry.
+</p>
+
+<p>
+The only downside to not talking about quasi-coherent sheaves is that without them the foundations of closed immersions are awkward.  With the usual definition (topological embedding + surjection on functions), it is difficult to prove that all closed subschemes of \(\operatorname{Spec} A\) are \(\operatorname{Spec} (A/I)\).  I took that as a black-box.  I don&rsquo;t think this is a serious issue, but it would be a mistake to omit the latter fact.  May be that should be taken as the definition (I think Ravi Vakil does this).
+</p>
+</div>
+</div>
+<div id="outline-container-org43328d7" class="outline-2">
+<h2 id="org43328d7">What I would cut/streamline/add</h2>
+<div class="outline-text-2" id="text-org43328d7">
+<p>
+To my surprise, localisation and tensor product of rings went quickly and smoothly.
+</p>
+
+<p>
+On the other hand, the basic constructions with \(\mathcal{O}_X\)-modules (hom, tensor, pull-back) took a long time!
+It would be good to streamline this part.
+These constructions (for locally free sheaves) should not be terribly taxing.
+</p>
+
+<p>
+It would be nice to include some of the following:
+</p>
+<ul class="org-ul">
+<li>Some &ldquo;real&rdquo; geometry involving even moderately complicated varieties (conics or cubics).</li>
+<li>Valuative criteria (using DVRs), and how maps from DVRs allow us to take limits in algebraic geometry.</li>
+<li>A proof that \(\operatorname{Spec}\) of a UFD has trivial Picard group.
+It has an elementary geometric proof using Cech cocycle computations.</li>
+<li>Grassmannians</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org6eda9e5" class="outline-2">
+<h2 id="org6eda9e5">What links here?</h2>
+<div class="outline-text-2" id="text-org6eda9e5">
+<ul class="org-ul">
+<li><a href="index.html#ID-ac782433-5dc9-49be-9b35-14d4aa7d1081">The geometry of schemes</a></li>
+<li><a href="../../index.html#ID-d990bcc9-227c-4e82-9e93-512139e14f45">Home</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+Created by <a href="mailto:anand.deopurkar@anu.edu.au">Anand Deopurkar</a> using <a href="https://www.gnu.org/software/emacs/">Emacs</a> 31.1 (<a href="https://orgmode.org">Org</a> mode 9.8.7).  <a href="https://github.com/deopurkar/deopurkar.github.io">Last modified</a>: 2026-12-09 Wed 13:24.
+</div>
+</body>
+</html>

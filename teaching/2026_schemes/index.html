@@ -1,0 +1,1001 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2026-12-09 Wed 13:26 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>The geometry of schemes</title>
+<meta name="author" content="Anand Deopurkar" />
+<meta name="generator" content="Org Mode" />
+<link rel="stylesheet" href="/css/main.css"><script src="/js/collapsibility.js"></script>
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<h1 class="title">The geometry of schemes</h1>
+<div class="properties" id="org9bba1ab">
+
+</div>
+
+<p>
+See also: <a href="reflection.html#ID-55676a06-0dce-450e-87bb-63da1e6af73c">my reflections on teaching this course</a>.
+</p>
+
+<p>
+This class is an introduction to algebraic geometry using the language of schemes.  We will follow the book <a href="https://canvas.anu.edu.au/files/2017545/download?download_frd=1&amp;verifier=349776b0-27ca-4d24-8265-1178253fca2f"><i>The geometry of schemes</i> by David Eisenbud and Joe Harris</a>.  In the spirit of the book, the class will be grounded in examples.
+</p>
+
+<p>
+This is expected to be a first course in algebraic geometry, which means that I will not assume any previous knowledge of algebraic geometry.  But I will assume a strong background in abstract algebra and exposure to differential geometry.  That is, to take this class, you should have taken Algebra 2 (MATH3345 or MATH6215) and Differential Geometry (MATH3342 or MATH6205).  If you have not already taken complex analysis, I strongly recommend taking it in parallel.
+</p>
+
+<p>
+We will meet on Tuesdays 1:30pm to 3:00pm and Thursdays 11am to 12:30pm in Hanna Neumann 1.37.
+</p>
+
+<p>
+The assessment will be:
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+</colgroup>
+<tbody>
+<tr>
+<td class="org-left">Writing lecture notes</td>
+<td class="org-right">10</td>
+</tr>
+
+<tr>
+<td class="org-left">Assignments</td>
+<td class="org-right">10</td>
+</tr>
+
+<tr>
+<td class="org-left">Midterm exam</td>
+<td class="org-right">30</td>
+</tr>
+
+<tr>
+<td class="org-left">Final exam</td>
+<td class="org-right">30</td>
+</tr>
+
+<tr>
+<td class="org-left">Final paper</td>
+<td class="org-right">20</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+The assignments will be bi-weekly.  I will mark them for completion only, but I will give feedback on selected problems.  I will also mark the lecture notes for completion only. 
+</p>
+<div id="outline-container-org2b05414" class="outline-2">
+<h2 id="org2b05414">Final exam information</h2>
+<div class="outline-text-2" id="text-org2b05414">
+<p>
+The final exam will be 2 hours long, on 6 November from 2pm to 4pm (location TBD).
+I will post practice questions shortly.  There will be no Homework 5.
+All the best for the end of the semester!
+</p>
+</div>
+<div id="outline-container-org24d4939" class="outline-3">
+<h3 id="org24d4939">Practice questions for the final</h3>
+<div class="outline-text-3" id="text-org24d4939">
+<ol class="org-ol">
+<li>Let \(X\) be a scheme.
+<ul class="org-ul">
+<li>Define: locally free \(O_X\)-module of rank \(1\) on \(X\).</li>
+<li>Give an example an \(X\) and a locally free \(O_X\)-module of rank 1 that is not free.</li>
+<li>Give an example of an \(X\) and an \(O_X\)-module that is not locally free of any rank.
+How do you prove that your example is not locally free?</li>
+</ul></li>
+
+<li><p>
+Let \(k\) be a field.
+All schemes and products are over \(\operatorname{Spec} k\).
+</p>
+
+<p>
+Let \(X = \mathbf{P}^1 \times \mathbf{A}^1\).
+</p>
+<ul class="org-ul">
+<li>Describe an affine open cover of \(X\).</li>
+<li>Find \(\operatorname{Pic}(X)\) using the Cech complex on your affine cover.</li>
+<li>Prove that the pull-back map gives an isomorphism \(\operatorname{Pic}(\mathbf{P}^1) \to \operatorname{Pic}(X)\).</li>
+<li>Find the space of global sections of the pull-back of \(\mathcal{O}(1)\).</li>
+</ul></li>
+
+<li><p>
+Let \(k\) be a field.
+All schemes and products are over \(\operatorname{Spec} k\).
+</p>
+
+<p>
+Let \(X = \mathbf{P}^2 \times \mathbf{P}^2\) with the two projections \(\pi_1\) and \(\pi_2\).
+Let \(L = \pi_1^{*} \mathcal{O}(-1) \otimes \pi_2^{*} \mathcal{O}(-1)\) and let \(L \to \mathcal{O}_X^3 \otimes \mathcal{O}_X^3 = \mathcal{O}_X^9\) be the tensor product of the pull-backs of the universal inclusions.
+</p>
+
+<p>
+Let \(p \colon \operatorname{Spec} k \to X\) be the point represented by the pair of homogeneous coordinates \(([a:b:c], [u:v:w])\).  Describe the pullback \(p^{*} L \to p^{*} \mathcal{O}_X^9\).  That is, describe the domain, the codomain, and the map.
+</p></li>
+
+<li>Let \(R =\mathbf{Z}[\sqrt {-5}]\) and let \(M\) be the ideal \(\langle 2,1+\sqrt {-5} \rangle\).
+<ul class="org-ul">
+<li>Prove that \(L = \widetilde M\) is locally free of rank 1.</li>
+<li>Find an \(n\) such that \(L^{\otimes n}\) is isomorphic to \(\mathcal{O}\).</li>
+</ul></li>
+
+<li>Let \(X = \operatorname{Spec} \mathbf{Q}[x,y]/(x^2+y^2-1)\).
+<ul class="org-ul">
+<li>Find an isomorphism \(X \times_{\operatorname{Spec} \mathbf{Q}} \operatorname{Spec} \mathbf{C} \to \operatorname{Spec} \mathbf{C}[t,t^{-1}]\).</li>
+<li>Is there an isomorphism \(X \to \operatorname{Spec} \mathbf{Q}[t,t^{-1}]\)?</li>
+</ul></li>
+
+<li>Consider the unique map \(\pi \colon \operatorname{Spec} \mathbf{Z}[x]/(x^p-1) \to \operatorname{Spec} \mathbf{Z}\).
+Describe the fiber product of \(\pi\) over \(\operatorname{Spec} k \to \operatorname{Spec} \mathbf{Z}\) for
+<ul class="org-ul">
+<li>\(k = \mathbf{Z}/ p \mathbf{Z}\)</li>
+<li>\(k = \mathbf{Z}/ \ell \mathbf{Z}\) for a prime \(\ell \neq p\).</li>
+<li>\(k = \mathbf{Q}\)</li>
+<li>\(k = \mathbf{C}\).</li>
+<li>\(k = \) an algebraic closure of \(\mathbf{Z} / p \mathbf{Z}\) or \(\mathbf{Z} / \ell \mathbf{Z}\) as above.</li>
+</ul></li>
+
+<li><p>
+Let \(k\) be a field.
+All schemes and products are over \(\operatorname{Spec} k\).
+</p>
+
+<p>
+Let \(X = \mathbf{A}^2\); let \(I = (x,y)\); and let \(U = X \setminus V(I)\).
+</p>
+<ul class="org-ul">
+<li>Prove that the map \(\mathcal{O}_U \to \mathcal{O}_U^{\otimes 2}\) defined by \(1 \mapsto (x,y)\) is a locally split injection.</li>
+<li>Let \(U \to \mathbf{P}^1\) be the map induced by the locally split injection above.
+Consider \(\operatorname{Spec} k \to \mathbf{P}^1\) given by the homogeneous coordinates \([a:b]\).
+Describe the fibre product \(\operatorname{Spec k} \times_{\mathbf{P}^1} U\).</li>
+</ul></li>
+</ol>
+</div>
+</div>
+</div>
+<div id="outline-container-org1eec4a6" class="outline-2">
+<h2 id="org1eec4a6">Lecture notes</h2>
+<div class="outline-text-2" id="text-org1eec4a6">
+<p>
+We kept an evolving set of lecture notes on overleaf.  The students took turns to write notes for each lecture, adding to these notes.  After they finished their draft, I met with the student and we edited and revised the draft together (about a 30 minute meeting).  This gave me some opportunity to talk individually with each student and give them feedback on their mathematical writing.
+</p>
+</div>
+</div>
+<div id="outline-container-org1a725f1" class="outline-2">
+<h2 id="org1a725f1">Lecture sketches</h2>
+<div class="outline-text-2" id="text-org1a725f1">
+</div>
+<div id="outline-container-org3feb265" class="outline-3">
+<h3 id="org3feb265">Lecture 1 (2026-07-28 Tue)</h3>
+<div class="outline-text-3" id="text-org3feb265">
+<p>
+The goal was to see the animals before learning the taxonomy.  We saw
+</p>
+<ul class="org-ul">
+<li>affine spaces, affine schemes</li>
+<li>projective spaces, projective schemes, projective space as a union of affine spaces</li>
+<li>the tautological line bundle on projective space</li>
+<li>\(\operatorname{GL}_n\), group schemes</li>
+<li>morphisms and isomorphisms</li>
+<li>the ring of functions of an affine scheme</li>
+<li>recovering the geometric points from the ring of functions</li>
+<li>geometric points of affine schemes of non-geometric origin like \(\operatorname{spec} \mathbf{Z}\) and \(\operatorname{spec} \mathbf{Z}[i]\)</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org0835b81" class="outline-3">
+<h3 id="org0835b81">Lecture 2 (2026-07-30 Thu)</h3>
+<div class="outline-text-3" id="text-org0835b81">
+<p>
+Reference: I.1.3 and I.1.4 in Eisenbud&ndash;Harris. 
+</p>
+
+<ul class="org-ul">
+<li>Presheaves, sheaves, stalks</li>
+<li>Ringed spaces</li>
+<li>Local rings, locally ringed spaces</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org23a3d95" class="outline-3">
+<h3 id="org23a3d95">Lecture 3 (2026-08-04 Tue)</h3>
+<div class="outline-text-3" id="text-org23a3d95">
+<p>
+Reference: I.1.2 
+</p>
+
+<ul class="org-ul">
+<li>The Zariski topology</li>
+<li>Axioms of a topology (in-class, but not discussed), \(D_f\) form a base (in-class, but not discussed).</li>
+<li>Examples: spec of \(\mathbf{Z}\), \(\mathbf{Q}\), \(\mathbf{C}[x]\), \(\mathbf{Z}/(24)\), \(\mathbf{C}[x]/(x^2)\), \(\mathbf{C}[x,y]/(y^2)\), \(\mathbf{C}[ [t] ] \), \(\mathbf{Z}[1/2]\), \(\mathbf{Z}[1/2,1/3]\), \(\mathbf{Z}_{(2)}\) (the set of fractions with odd denominator).</li>
+<li>Functoriality: \(R \to S\) induces a continuous map \(\operatorname{spec} S \to \operatorname{spec} R\).</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orgcc2aac5" class="outline-3">
+<h3 id="orgcc2aac5">Lecture 4 (2026-08-06 Thu)</h3>
+<div class="outline-text-3" id="text-orgcc2aac5">
+<p>
+Reference: I.1.2 in <a href="https://canvas.anu.edu.au/files/2017545/download?download_frd=1&amp;verifier=349776b0-27ca-4d24-8265-1178253fca2f">Eisenbud&ndash;Harris</a>, 1.2.3 in <a href="https://canvas.anu.edu.au/files/2017542/download?download_frd=1&amp;verifier=cdf7eee7-ec83-4b11-b27e-b59f45758cb3">Vakil</a>
+</p>
+
+<ul class="org-ul">
+<li>Zariski topology continued</li>
+<li>Localisation of rings</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org83a34f2" class="outline-3">
+<h3 id="org83a34f2">Lecture 5 (2026-08-11 Tue)</h3>
+<div class="outline-text-3" id="text-org83a34f2">
+<p>
+Reference: I.1.4 in <a href="https://canvas.anu.edu.au/files/2017545/download?download_frd=1&amp;verifier=349776b0-27ca-4d24-8265-1178253fca2f">Eisenbud&ndash;Harris</a>
+</p>
+
+<ul class="org-ul">
+<li>The sheaf of rings on an affine scheme</li>
+<li>Examples</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orga286488" class="outline-3">
+<h3 id="orga286488">Lecture 6 (2026-08-13 Thu)</h3>
+<div class="outline-text-3" id="text-orga286488">
+<p>
+Reference: I.2.3 in <a href="https://canvas.anu.edu.au/files/2017545/download?download_frd=1&amp;verifier=349776b0-27ca-4d24-8265-1178253fca2f">Eisenbud&ndash;Harris</a>
+</p>
+
+<ul class="org-ul">
+<li>Morphisms of locally ringed spaces</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orgb6c5718" class="outline-3">
+<h3 id="orgb6c5718">Lecture 7 (2026-08-18 Tue)</h3>
+<div class="outline-text-3" id="text-orgb6c5718">
+<p>
+Reference: I.2.3 in <a href="https://canvas.anu.edu.au/files/2017545/download?download_frd=1&amp;verifier=349776b0-27ca-4d24-8265-1178253fca2f">Eisenbud&ndash;Harris</a>
+</p>
+
+<ul class="org-ul">
+<li>The map induced by \(R \to S\)</li>
+<li>Maps to affine schemes</li>
+<li>Maps from \(\operatorname{Spec} k[\epsilon]/\epsilon^2\)</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orgc9e74e4" class="outline-3">
+<h3 id="orgc9e74e4">Lecture 9 (2026-08-20 Thu)</h3>
+<div class="outline-text-3" id="text-orgc9e74e4">
+<p>
+Reference: I.2.4 in  <a href="https://canvas.anu.edu.au/files/2017545/download?download_frd=1&amp;verifier=349776b0-27ca-4d24-8265-1178253fca2f">Eisenbud&ndash;Harris</a>
+</p>
+
+<ul class="org-ul">
+<li>Non-affine schemes by gluing affine schemes</li>
+<li>Projective spaces</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org57d7ca4" class="outline-3">
+<h3 id="org57d7ca4">Lecture 10 (2026-08-25 Tue)</h3>
+<div class="outline-text-3" id="text-org57d7ca4">
+<p>
+Reference: I.1.3 in <a href="https://canvas.anu.edu.au/files/2017545/download?download_frd=1&amp;verifier=349776b0-27ca-4d24-8265-1178253fca2f">Eisenbud&ndash;Harris</a> for surjections of sheaves and sheafification; I.2.1 for closed subschemes.  <a href="https://canvas.anu.edu.au/files/2017542/download?download_frd=1&amp;verifier=cdf7eee7-ec83-4b11-b27e-b59f45758cb3">Vakil</a> (Chapter 9) takes the local model for affine as the definition of a closed embedding and gives the equivalence with the sheaf-theoretic notion as a hard but unimportant exercise (9.1.H).  
+</p>
+
+<ul class="org-ul">
+<li>Sheafification, quotient sheaves</li>
+<li>Closed embeddings</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org94cdba2" class="outline-3">
+<h3 id="org94cdba2">Lecture 11  (2026-08-25 Tue)</h3>
+<div class="outline-text-3" id="text-org94cdba2">
+<p>
+Reference: I.4 and III.2.5 in <a href="https://canvas.anu.edu.au/files/2017545/download?download_frd=1&amp;verifier=349776b0-27ca-4d24-8265-1178253fca2f">Eisenbud&ndash;Harris</a> or   
+</p>
+
+<ul class="org-ul">
+<li>Maps between non-affine varieties</li>
+<li>Veronese embeddings</li>
+<li>Morphisms to \(\mathbf{P}^n\) (only the statement).</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org6c5fa87" class="outline-3">
+<h3 id="org6c5fa87">Lecture 12 (2026-08-27 Thu)</h3>
+<div class="outline-text-3" id="text-org6c5fa87">
+<p>
+Midterm exam.
+</p>
+</div>
+</div>
+<div id="outline-container-orgcdcba22" class="outline-3">
+<h3 id="orgcdcba22">Lecture 13 (2026-09-22 Tue)</h3>
+<div class="outline-text-3" id="text-orgcdcba22">
+<p>
+Reference: I could not find this in Eisenbud&ndash;Harris or Vakil.  The closest I could find is Exercise 4.5 in Chapter III of Hartshorne&rsquo;s book.  More details are in Gortz and Wedhorn&rsquo;s book <i>Algebraic Geometry 1</i> (Section 11.6), but they do it for locally free modules of rank \(n\) (not just \(1\)).  The important simplification for \(n = 1\), is that all groups involved are abelian.   
+</p>
+
+<ul class="org-ul">
+<li>Line bundles</li>
+<li>Line bundles trivialised on a cover; transition functions</li>
+<li>Identification with the first Cech cohomology of \(\mathcal{O}^{\times}\)</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org6cb4e27" class="outline-3">
+<h3 id="org6cb4e27">Lecture 14 (2026-09-24 Thu)</h3>
+<div class="outline-text-3" id="text-org6cb4e27">
+<p>
+Finished proving the description of morphisms to \(\mathbf{P}^n\) in terms of line bundles.
+</p>
+</div>
+</div>
+<div id="outline-container-org549303d" class="outline-3">
+<h3 id="org549303d">Lecture 15 (2026-09-29 Tue)</h3>
+<div class="outline-text-3" id="text-org549303d">
+<p>
+Products
+</p>
+</div>
+</div>
+<div id="outline-container-org29e8354" class="outline-3">
+<h3 id="org29e8354">Lecture 16 (2026-10-01 Thu)</h3>
+<div class="outline-text-3" id="text-org29e8354">
+<p>
+Fibred products; scheme theoretic fibres.
+</p>
+</div>
+</div>
+<div id="outline-container-org4807c23" class="outline-3">
+<h3 id="org4807c23">Lecture 17  (2026-10-06 Tue)</h3>
+<div class="outline-text-3" id="text-org4807c23">
+<p>
+Fibred products of affines
+</p>
+</div>
+</div>
+<div id="outline-container-org1365235" class="outline-3">
+<h3 id="org1365235">Lecture 18  (2026-10-08 Thu)</h3>
+<div class="outline-text-3" id="text-org1365235">
+<p>
+Fibred products more generally
+</p>
+</div>
+</div>
+<div id="outline-container-orgb087c56" class="outline-3">
+<h3 id="orgb087c56">Lecture 19  (2026-10-13 Tue)</h3>
+<div class="outline-text-3" id="text-orgb087c56">
+<p>
+Universal line bundles, products of projective spaces, Segre map.
+</p>
+</div>
+</div>
+<div id="outline-container-orga4c47e2" class="outline-3">
+<h3 id="orga4c47e2">Lecture 20  (2026-10-15 Thu)</h3>
+<div class="outline-text-3" id="text-orga4c47e2">
+<p>
+Pull-backs of \(O_{X}\)-modules.
+</p>
+</div>
+</div>
+<div id="outline-container-org853f719" class="outline-3">
+<h3 id="org853f719">Lecture 21  (2026-10-20 Tue)</h3>
+<div class="outline-text-3" id="text-org853f719">
+<p>
+Homs and tensor products.  Global sections of line bundles on projective spaces.
+</p>
+</div>
+</div>
+<div id="outline-container-orgdebcd11" class="outline-3">
+<h3 id="orgdebcd11">Last couple of lectures</h3>
+<div class="outline-text-3" id="text-orgdebcd11">
+<p>
+Global sections of line bundles on projective spaces.
+The statement of Serre&rsquo;s GAGA.
+</p>
+</div>
+</div>
+</div>
+<div id="outline-container-orgf9a202b" class="outline-2">
+<h2 id="orgf9a202b">Unproved truths</h2>
+<div class="outline-text-2" id="text-orgf9a202b">
+<p>
+To proceed at a reasonable place, we will have to accept some facts without proof, even though they are important in the story.  This is a list of such facts.
+</p>
+
+<ol class="org-ol">
+<li><p>
+The Nullstellensatz:  Let \(k\) be an algebraically closed field. 
+The maximal ideals of \(k[x_1,\dots,x_n]\) are precisely the ideals of the form \((x_1-a_1, \dots, x_n-a_n)\), where \((a_1,\dots,a_n) \in k^n\).  So, if \(m \subset k[x_1,\dots, x_n]\) is a maximal ideal then the natural map \(k \to k[x_1,\dots,x_n]/m\) is an isomorphism. 
+</p>
+
+<p>
+If \(k\) is not algebraically closed, then this is not true, but something close is true.
+In this case, the natural map \(k \to k[x_1,\dots,x_n]/m\) is a finite extension of fields.
+</p></li>
+
+<li><p>
+The gluing construction works.
+That is, given a collection of locally ringed spaces \(U_i\) together with open subsets \(U_{ij} \subset U_i\) and isomorphisms \(\phi_{ij} \colon U_{ij} \to U_{ji}\) satisfying the correct compatibility condition, there is a locally ringed space \(X\) with an open cover by copies of \(U_i\) such that the identity maps on the intersections correspond to the maps \(\phi_{ij}\).
+</p>
+
+<p>
+See I.2.4 in Eisenbud&ndash;Harris for the complete statement (but no proof).
+Also see 4.4.A in Vakil (also just the statement but no proof, and marked as &ldquo;essential exercise&rdquo;).
+In my opinion, no one other than yourself can convince yourself that this works.
+</p></li>
+
+<li>Equivalent characterisations of closed embeddings of \(\operatorname{Spec} A = X\)
+<ol class="org-ol">
+<li>Maps of the form \(\operatorname{Spec} A/I \to \operatorname{Spec} A\)</li>
+<li>Maps \(f \colon Y \to X\) that are topological embeddings and \(O_X \to f_{*} O_Y\) is surjective.</li>
+</ol></li>
+</ol>
+</div>
+</div>
+<div id="outline-container-org7f76176" class="outline-2">
+<h2 id="org7f76176">Assignments</h2>
+<div class="outline-text-2" id="text-org7f76176">
+</div>
+<div id="outline-container-org326315c" class="outline-3">
+<h3 id="org326315c">Schemes - assignment 1 (due <span class="timestamp-wrapper"><span class="timestamp">[2026-08-14 Fri]</span></span>)</h3>
+<div class="outline-text-3" id="text-org326315c">
+<p>
+Make sure you can do all of these exercises, but write and submit a only one of them.  It will be helpful if you also wrote how you think you did on the other problems.  For example, &ldquo;I could do 1 by myself; 2 and 3 with some help; and I am unsure about 4.&rdquo;
+</p>
+
+<ol class="org-ol">
+<li>Describe the topological space and the sheaf of functions of the following schemes.
+<ol class="org-ol">
+<li>\(\operatorname{Spec} \mathbf{C}[x]/x^2\)</li>
+<li>\(\operatorname{Spec} \mathbf{C}[x,y]/(x^2,xy,y^2)\)</li>
+<li>\(\operatorname{Spec} \mathbf{C}[x]/(x^3-x^2)\)</li>
+<li>\(\operatorname{Spec} \mathbf{R}[x]/(x^2+1)(x^2+2)\)</li>
+<li>\(\operatorname{Spec} \mathbf{Z}/24 \mathbf{Z}\)</li>
+<li>\(\operatorname{Spec} \mathbf{C}[ [t] ]\)</li>
+</ol></li>
+
+<li><p>
+Let \(R\) be a ring and \(f \in R\).  Prove that the following are equivalent.
+</p>
+<ol class="org-ol">
+<li>The element \(f\) is nilpotent.</li>
+<li>The element \(f\) evaluated at every point of \(\operatorname{Spec} R\) is zero.</li>
+</ol>
+
+<p>
+<i>Hint</i>: Use the localisation \(R_f\).
+</p></li>
+
+<li><p>
+Let \(k\) be a field and \(R\) and \(S\) be finitely generated \(k\)-algebras.
+Let \(\phi \colon R \to S\) be a \(k\)-homomorphism.
+</p>
+<ul class="org-ul">
+<li>Use the Nullstellensatz to prove that the pre-image of a maximal ideal is maximal.</li>
+<li>Give an example showing that this is false without the &ldquo;finitely generated&rdquo; assumption.</li>
+</ul>
+
+<p>
+Feel free to assume that \(k\) is algebraically closed.  But the proof in general is only slightly harder.
+</p></li>
+
+<li><p>
+In light of (2), prove a stronger version of (1) when \(R\) is a finitely generated algebra over a field \(k\).  The following are equivalent:
+</p>
+<ol class="org-ol">
+<li>The element \(f\) is nilpotent.</li>
+<li>The element \(f\) evaluated at every <i>closed</i> point of \(\operatorname{Spec} R\) is zero.</li>
+</ol>
+
+<p>
+In particular, suppose \(k\) is algebraically closed and \(R = k[x_1,\dots,x_n]/I\).
+Let \(Z \subset k^n\) be the set of \((a_1,\dots,a_n)\) such that for all \(f \in I\), we have \(f(a_1,\dots,a_n) = 0\). 
+Then \(f \in R\) is nilpotent if and only if \(f(a_1,\dots,a_n) = 0\) for all \((a_1,\dots, a_n) \in Z\).
+So, if \(R\) does not have (nonzero) nilpotents, then the map from \(R\) to the set of \(k\)-valued functions on \(Z\) is injective.  In this case, there is no harm in thinking of sections of the structure sheaf as \(k\)-valued functions.
+</p></li>
+</ol>
+</div>
+</div>
+<div id="outline-container-orgbb01d80" class="outline-3">
+<h3 id="orgbb01d80">Schemes - assignment 2 (due <span class="timestamp-wrapper"><span class="timestamp">[2026-08-28 Fri]</span></span>)</h3>
+<div class="outline-text-3" id="text-orgbb01d80">
+<p>
+Make sure you can do all of these exercises, but write and submit a only one of them.  It will be helpful if you also wrote how you think you did on the other problems.  For example, &ldquo;I could do 1 by myself; 2 and 3 with some help; and I am unsure about 4.&rdquo;
+</p>
+
+<ol class="org-ol">
+<li>Let \(X = \operatorname{Spec} \mathbf{C}[x,y] - (0,0)\).
+Prove that \(X\) is not isomorphic to an affine scheme.</li>
+<li>Let \(X = \mathbf{C}\) with the Euclidean topology and let \(C\) be the sheaf of continuous functions on \(X\).
+The natural map \(\mathbf{C}[x] \to C(X)\) induces a map of locally ringed spaces \(\phi \colon X \to \operatorname{Spec} \mathbf{C}[x] = Y\).
+Describe it explicitly: where does a point of \(X\) go?  What is the sheaf \(\phi_{*} C\)?  What is the map \(O_{Y} \to \phi_{*} C\)?</li>
+<li>Prove that the Zariski topology on an affine scheme is quasicompact (every open cover has a finite subcover).</li>
+<li>Consider the map \(\pi \colon \operatorname{Spec} \mathbf{C}[u,v] \to \operatorname{Spec} \mathbf{C}[x,y]\) induced by the map of \(\mathbf{C}\)-algebras \(\mathbf{C}[x,y] \to \mathbf{C}[u,v]\) given by \(x \mapsto u, y \mapsto uv\).
+<ul class="org-ul">
+<li>Show that for most \((a,b)\), the pre-image of the closed point \((x-a,y-b)\) is a closed point.
+What are the exceptions?</li>
+<li>Find the pre-image of the closed point \((x,y)\).</li>
+<li>Prove that the map
+\[ \pi^{-1} \left(\operatorname{Spec} \mathbf{C}[x,y] - V(x) \right) \to \operatorname{Spec} \mathbf{C}[x,y] - V(x)\]
+is an isomorphism.</li>
+</ul></li>
+</ol>
+</div>
+</div>
+<div id="outline-container-orge75f793" class="outline-3">
+<h3 id="orge75f793">Schemes - assignment 3 (due <span class="timestamp-wrapper"><span class="timestamp">[2026-09-25 Fri]</span></span>)</h3>
+<div class="outline-text-3" id="text-orge75f793">
+<p>
+Make sure you can do all of these exercises, but write and submit a only one of them.  It will be helpful if you also wrote how you think you did on the other problems.  For example, &ldquo;I could do 1 by myself; 2 and 3 with some help; and I am unsure about 4.&rdquo;
+</p>
+
+<ol class="org-ol">
+<li>Let \(k\) be a field and \(p\) a prime number.
+Let \(\mu_p\) be the \(k\)-scheme \(\mu_p = \operatorname{Spec} k[x]/(x^p-1)\).
+All morphisms below are to be understood as morphisms of \(k\)-schemes.
+
+<ol class="org-ol">
+<li>Let \(k = \mathbf{Q}\).
+Describe the points of the underlying topological space \(\mu_p\) and the Zariski topology.
+What are the residue fields at the points?</li>
+
+<li>Again for \(k = \mathbf{Q}\), describe the maps \(\operatorname{Spec} k \to \mu_p\) and \(\operatorname{Spec} \overline k \to \mu_p\).</li>
+
+<li>Now for a general \(k\), find the tangent space to \(\mu_p\) at point \(\operatorname{Spec} k \to \mu_p\) given by \(x \mapsto 1\).
+(The answer will depend on the characteristic).</li>
+</ol></li>
+
+<li>Prove that the only morphism from \(\mathbf{P}^1_k\) to an affine \(k\)-scheme is the constant morphism.
+(That is, it factors through \(\mathbf{P}^1_k \to \operatorname{Spec} k\).)</li>
+
+<li>Let \(k\) be a field.
+Fix an integer \(n\).
+Let \(X\) be the \(k\)-scheme obtained by gluing two copies of \(\mathbf{A}^2\) as follows:
+<ul class="org-ul">
+<li>First copy: \(\operatorname{Spec} k[x,u]\)</li>
+<li>Second copy: \(\operatorname{Spec} k[y,v]\)</li>
+<li>Gluing: identify \(\operatorname{Spec} k[y,y^{-1},v]\) in the second copy with \(\operatorname{Spec} k[x,x^{-1},u]\) in the second copy by the isomorphism induced by
+\[ k[x,x^{-1},u] \to k[y,y^{-1},v] \quad x \mapsto y^{-1}, u \mapsto y^{n}v.\]</li>
+</ul></li>
+</ol>
+
+
+<ol class="org-ol">
+<li>Show that the morphisms \(\operatorname{Spec}k[x,u] \to \operatorname{Spec} k[x]\) induced by inclusion (and similarly on the other chart) give a morphism \(X \to \mathbf{P}^1\).</li>
+<li>Construct a section \(\mathbf{P}^1 \to X\).</li>
+<li>Is \(X\) affine?</li>
+<li>Find all sections \(\mathbf{P}^1 \to X\).</li>
+</ol>
+
+<p>
+For \(k = \mathbf{R}\), try to visualise the \(\mathbf{R}\)-points of \(X\).
+For \(n = 0\), it is just \(\mathbf{R}P^1 \times \mathbf{R}\).
+For \(n = \pm 1\), it looks like the mobius band.
+</p>
+</div>
+</div>
+<div id="outline-container-org0e83ec4" class="outline-3">
+<h3 id="org0e83ec4">Schemes - assignment 4 (due <span class="timestamp-wrapper"><span class="timestamp">[2026-10-16 Fri]</span></span>)</h3>
+<div class="outline-text-3" id="text-org0e83ec4">
+<ol class="org-ol">
+<li><p>
+Given a ring \(R\) and an \(R\)-module \(M\), recall that we constructed a sheaf \(\widetilde M\) on \(\operatorname{Spec} R\).
+This is the sheaf which on the open set \(D_f\) takes the value \(M_f\).
+The sheaf \(\widetilde M\) on \(\operatorname{Spec} R\) allows us to geometrically think about the module \(M\).
+</p>
+
+<p>
+Let \(R = \mathbf{Z}\).
+Take a torsion module \(M\), for example, \(M = \mathbf{Z}/8 \oplus \mathbf{Z}/27\).
+Describe \(\widetilde M\).
+</p></li>
+
+<li><p>
+Let \(F\) be a sheaf on a scheme \(X\) and let \(Z \subset X\) be a closed subset. 
+We say that \(F\) is <i>supported on \(Z\)</i> if the restriction of \(F\) to \(X - Z\) is zero.
+</p>
+
+<p>
+Let \(R = \mathbf{Z}\).
+Let \(M\) be a finite abelian group; think of it as an \(R\)-module.
+The following is a geometric way to think about the structure theorem of abelian groups.
+</p>
+
+<ol class="org-ol">
+<li>Prove that there exists \(r \in R\) such that \(rM = 0\).
+Conclude that \(\widetilde M\) is supported on a finite set of closed points.</li>
+
+<li>Conclude that \(M\) is the direct sum of its stalks \(M_p\).</li>
+
+<li>Prove that for some \(n\), we have \(p^{n} M_p = 0\).
+That is \(M_p\) is a \(\mathbf{Z}/p^n \mathbf{Z}\)-module.</li>
+</ol>
+
+<p>
+To get the full classification, we now need to classify \(\mathbf{Z}/p^n \mathbf{Z}\)-modules.
+But let us leave things here.
+</p></li>
+
+<li>Do the same exercise with \(R = \mathbf{C}[t]\), and deduce that for &ldquo;geometric reasons&rdquo;, a \(\mathbf{C}[t]\)-module that is a finite dimensional \(\mathbf{C}\) vector space is a direct sum of subspaces annihilated by \((t-a_i)^{n_i}\) for finitely many \(a_i \in \mathbf{C}\) and \(n_i \in \mathbf{Z}_{> 0}\).</li>
+
+<li><p>
+Do the same exercise with \(R = \mathbf{C}[x,y]\).  
+What &ldquo;structure theorem&rdquo; can you deduce about \(\mathbf{C}[x,y]\)-modules that are finite dimensional \(\mathbf{C}\) vector spaces?
+</p>
+
+<p>
+(Aside: Just as a  \(\mathbf{C}[t]\)-module is a  \(\mathbf{C}\) vector space with an endomorphism, a \(\mathbf{C}[x,y]\)-module is a \(\mathbf{C}\) vector space with a pair of commuting endomorphisms.)
+</p></li>
+
+<li>Let \(F\) be a sheaf of \(O_X\)-modules on a scheme \(X\).
+Define \(G\) as the presheaf that sends \(U\) to \(\operatorname{Hom}_{O_U}(F|_U, O_U)\).
+Prove that \(G\) is a sheaf.
+Furthermore, if \(F\) is locally  free of rank \(n\), then \(G\) is also locally free of rank \(n\).
+The sheaf \(G\) is called the dual of \(F\) and is denoted by \(F^{\vee}\).</li>
+
+<li><p>
+Let \(F, G\) be locally free \(O_X\)-modules on \(X\) and let \(F \to G\) be a map of \(O_X\)-modules.  
+Prove that the following two conditions are equivalent:
+</p>
+<ol class="org-ol">
+<li>\(F \to G\) is a locally split injection.</li>
+<li>\(G^{\vee} \to F^{\vee}\) is a surjection.</li>
+</ol>
+
+<p>
+This equivalence gives another description of maps to \(\mathbf{P}^n\): a map from \(X\) to \(\mathbf{P}^n\) is a line bundle \(M\) on \(X\) together with a surjection \(O_X^{n+1} \to M\).
+</p></li>
+</ol>
+</div>
+</div>
+</div>
+<div id="outline-container-org367da37" class="outline-2">
+<h2 id="org367da37">General comments about the papers</h2>
+<div class="outline-text-2" id="text-org367da37">
+<dl class="org-dl">
+<dt>Introduction</dt><dd><p>
+A good introduction will answer the questions (1) what is this paper about, (2) why is it interesting, (3) what is its broader context or motivation.  The second two questions are typically harder, but one possibility for our class is to motivate what you are trying to do by recalling a more familiar construction in topology, differential geometry, or algebra.  But (1) is easier.  Your introduction should make absolutely clear what the main point of the paper is and how it is achieved.  After reading the introduction, the readers should not be surprised by anything that comes later.
+</p>
+
+<p>
+For a 5-10 page paper, you should aim for a 1 page introduction.
+</p></dd>
+
+<dt>Focus</dt><dd>Keep the paper focused.  In a 5-10 page paper, you can&rsquo;t do too much.  Choose a result/construction/example as your goal and let it guide your selection of what to include and what to exclude.</dd>
+
+<dt>Signposting</dt><dd>Provide guides to the reader by periodically reminding them what has been done and what comes ahead.  You can do this by including sentences like:
+<ul class="org-ul">
+<li>Having defined &hellip;., we now see how to compute it for affine schemes.</li>
+<li>We are now ready to state the main theorem.</li>
+<li>Before we state the main theorem, we need some notation.</li>
+<li>We have finished proving the lemma; now we turn to the proof of the theorem.</li>
+</ul></dd>
+
+<dt>Motivation</dt><dd></dd>
+</dl>
+<p>
+Try to write an introductory sentence for all major definitions and theorems.
+For example, before you state a theorem in <code>\begin{theorem}...\end{theorem}</code>, include a sentence like:
+</p>
+<ul class="org-ul">
+<li>The following is the main theorem of the paper/this section.</li>
+<li>The following theorem allows us to &hellip;&hellip;</li>
+</ul>
+<p>
+Before you give a major definition in <code>\begin{definition}...\end{definition}</code>, include a sentence like:
+</p>
+<ul class="org-ul">
+<li>We now give the precise definition.</li>
+<li>The following is the key definition of the paper/section.</li>
+</ul>
+<p>
+Before an example, include a sentence that explains why you are including the example.
+For example:
+</p>
+<ul class="org-ul">
+<li>The following example shows that the morphism need not be unique.</li>
+<li>We now give a non-affine example.</li>
+</ul>
+<p>
+An introductory sentence is also helpful for minor definitions and theorems, but in those cases, it is more acceptable to skip.
+</p>
+</div>
+<div id="outline-container-org698ebe1" class="outline-3">
+<h3 id="org698ebe1">More detailed criteria.</h3>
+<div class="outline-text-3" id="text-org698ebe1">
+<p>
+The following are some things I will look for in your papers. 
+</p>
+<ul class="org-ul">
+<li><b>The title</b>                                                
+<ul class="org-ul">
+<li><i>is descriptive.</i></li>
+<li><i>is concise.</i></li>
+</ul></li>
+<li><b>The introduction</b>                                         
+<ul class="org-ul">
+<li><i>motivates the topic.</i></li>
+<li><i>summarises all the key results.</i></li>
+<li><i>gives an outline of the rest of the paper.</i></li>
+<li><i>is not overly technical or overly vague.</i></li>
+</ul></li>
+<li><b>The sections</b>                                             
+<ul class="org-ul">
+<li><i>are titled informatively.</i></li>
+<li><i>are arranged in a logical order.</i></li>
+<li><i>are of appropriate length.</i></li>
+</ul></li>
+<li><b>Theorems and definitions</b>                                 
+<ul class="org-ul">
+<li><i>are in the correct environment.</i></li>
+<li><i>are stated precisely.</i></li>
+<li><i>are stated concisely.</i></li>
+<li><i>are motivated.</i></li>
+</ul></li>
+<li><b>Proofs</b>                                                   
+<ul class="org-ul">
+<li><i>are in the correct environment.</i></li>
+<li><i>are correct.</i></li>
+<li><i>are readable (not overly long or short).</i></li>
+</ul></li>
+<li><b>Surrounding discussion</b>                                   
+<ul class="org-ul">
+<li><i>guides the reader by periodic recaping and fore-shadowing.</i></li>
+</ul></li>
+<li><b>Language and grammar</b>                                     
+<ul class="org-ul">
+<li><i>Everything is a part of a complete sentence.</i></li>
+<li><i>Spelling, grammar, and punctuation are correct.</i></li>
+<li><i>Sentences are not overly long.</i></li>
+<li><i>Writing is organised in logical paragraphs.</i></li>
+</ul></li>
+<li><b>Mathematical matters</b>                                     
+<ul class="org-ul">
+<li><i>Sentences do not start with a mathematical symbol.</i></li>
+<li><i>Mathematical expressions are adequately separated.</i></li>
+<li><i>Notation is not too cumbersome.</i></li>
+<li><i>Notation is consistent.</i></li>
+<li><i>Mathematical terms are used precisely.</i></li>
+</ul></li>
+<li><b>References</b>                                               
+<ul class="org-ul">
+<li><i>Proper citations are given.</i></li>
+<li><i>A list of references is included in a consistent format.</i></li>
+</ul></li>
+</ul>
+</div>
+</div>
+</div>
+<div id="outline-container-org49a8f46" class="outline-2">
+<h2 id="org49a8f46">Papers</h2>
+<div class="outline-text-2" id="text-org49a8f46">
+<p>
+Here are some ideas for the final paper.  If you have a different topic in mind, feel free (but discuss it with me first).  I am happy to suggest references and help you refine the topic.  Your paper should be about 5 to 10 pages long.  You will not be able to cover everything under these headings in 5-10 pages, so you should carefully choose a small subtopic and explain it well.  It is OK if more than one of you choose the same topic.
+</p>
+
+<p>
+The timeline is as follows
+</p>
+<ul class="org-ul">
+<li>Tell me what you want to write about by the end of Week 8,</li>
+<li>Submit a first draft by the end of Week 10,</li>
+<li>Submit a revision by the end of Week 12.</li>
+</ul>
+</div>
+<div id="outline-container-orgd546e5b" class="outline-3">
+<h3 id="orgd546e5b">The Nullstellensatz</h3>
+<div class="outline-text-3" id="text-orgd546e5b">
+<ul class="org-ul">
+<li>A proof of the Nullstellensatz</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org77b4864" class="outline-3">
+<h3 id="org77b4864">Quasicoherent and coherent sheaves</h3>
+<div class="outline-text-3" id="text-org77b4864">
+<ul class="org-ul">
+<li>Definitions,</li>
+<li>Examples,</li>
+<li>Basic properties</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org4610989" class="outline-3">
+<h3 id="org4610989">Cech cohomology</h3>
+<div class="outline-text-3" id="text-org4610989">
+<ul class="org-ul">
+<li>Definition</li>
+<li>Example computation</li>
+<li>A theorem</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org2233c68" class="outline-3">
+<h3 id="org2233c68">Grassmannians</h3>
+<div class="outline-text-3" id="text-org2233c68">
+<ul class="org-ul">
+<li>Definition</li>
+<li>Construction</li>
+<li>Functor of points</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org964a751" class="outline-3">
+<h3 id="org964a751">Ample and very ample line bundles</h3>
+<div class="outline-text-3" id="text-org964a751">
+<ul class="org-ul">
+<li>Definition</li>
+<li>Examples</li>
+<li>Non-examples</li>
+<li>A theorem</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org9bd1c47" class="outline-3">
+<h3 id="org9bd1c47">Flat morphisms</h3>
+<div class="outline-text-3" id="text-org9bd1c47">
+<ul class="org-ul">
+<li>Definiton</li>
+<li>Examples</li>
+<li>Non-examples</li>
+<li>Finite flat morphisms?</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org518fd93" class="outline-3">
+<h3 id="org518fd93">Smooth morphisms</h3>
+<div class="outline-text-3" id="text-org518fd93">
+<ul class="org-ul">
+<li>Definiton</li>
+<li>Examples</li>
+<li>Non-examples</li>
+<li>Infinitesimal criterion?</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org2e1b1d4" class="outline-3">
+<h3 id="org2e1b1d4">Etale morphisms</h3>
+<div class="outline-text-3" id="text-org2e1b1d4">
+<ul class="org-ul">
+<li>Definiton</li>
+<li>Examples</li>
+<li>Non-examples</li>
+<li>Infinitesimal criterion?</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orgf746937" class="outline-3">
+<h3 id="orgf746937">Separated and proper morphisms</h3>
+<div class="outline-text-3" id="text-orgf746937">
+<ul class="org-ul">
+<li>Definiton</li>
+<li>Examples</li>
+<li>Non-examples</li>
+<li>Valuative criterion?</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org9b387ef" class="outline-3">
+<h3 id="org9b387ef">Plane conics</h3>
+<div class="outline-text-3" id="text-org9b387ef">
+<ul class="org-ul">
+<li>Definition</li>
+<li>Classification theorem (over arbitrary field)</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orgddc70f3" class="outline-3">
+<h3 id="orgddc70f3">The Proj construction</h3>
+<div class="outline-text-3" id="text-orgddc70f3">
+<ul class="org-ul">
+<li>Definition</li>
+<li>Example</li>
+<li>Motivation?</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org007d0af" class="outline-3">
+<h3 id="org007d0af">Dimension</h3>
+<div class="outline-text-3" id="text-org007d0af">
+<ul class="org-ul">
+<li>Various definitions</li>
+<li>Examples</li>
+<li>Theorem(s) about equivalence</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orge1d5834" class="outline-3">
+<h3 id="orge1d5834">Kahler differentials</h3>
+<div class="outline-text-3" id="text-orge1d5834">
+<ul class="org-ul">
+<li>Definition</li>
+<li>Examples</li>
+<li>Connection with smoothness?</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org866e2aa" class="outline-3">
+<h3 id="org866e2aa">Group schemes</h3>
+<div class="outline-text-3" id="text-org866e2aa">
+<ul class="org-ul">
+<li>Definition</li>
+<li>Examples</li>
+<li>Theorem?</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orgb46ab58" class="outline-3">
+<h3 id="orgb46ab58">Dedekind schemes</h3>
+<div class="outline-text-3" id="text-orgb46ab58">
+<ul class="org-ul">
+<li>Definition</li>
+<li>Examples (geometric and arithmetic)</li>
+</ul>
+</div>
+</div>
+</div>
+<div id="outline-container-org4d4397f" class="outline-2">
+<h2 id="org4d4397f">What links here?</h2>
+<div class="outline-text-2" id="text-org4d4397f">
+<ul class="org-ul">
+<li><a href="reflection.html#ID-55676a06-0dce-450e-87bb-63da1e6af73c">Teaching <i>Schemes</i> as a first course in algebraic geometry</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+Created by <a href="mailto:anand.deopurkar@anu.edu.au">Anand Deopurkar</a> using <a href="https://www.gnu.org/software/emacs/">Emacs</a> 31.1 (<a href="https://orgmode.org">Org</a> mode 9.8.7).  <a href="https://github.com/deopurkar/deopurkar.github.io">Last modified</a>: 2026-12-09 Wed 13:23.
+</div>
+</body>
+</html>
