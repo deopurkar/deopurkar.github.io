@@ -226,6 +226,21 @@ Pre-formatted text.
   }
 #+end_src
 
+Backlinks
+#+begin_src scss
+  .backlinks {
+      margin-top: 1em;
+      border-top: 1px solid $writing-pop;
+      h2 {
+  	border-bottom: none;
+  	display: inline;
+      }
+      ul, li {
+  	display: inline;
+      }
+  }
+#+end_src
+
 
 ** Table of contents
 #+begin_src scss

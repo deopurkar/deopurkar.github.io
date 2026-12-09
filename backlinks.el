@@ -75,7 +75,6 @@
       (insert " What links here?")
       (insert "\n")
       (insert ":PROPERTIES:\n")
-      (insert ":HTML_HEADLINE_CLASS: backlinks_head\n")
       (insert ":HTML_CONTAINER_CLASS: backlinks\n")
       (insert ":END:\n")
       (insert "- ")
