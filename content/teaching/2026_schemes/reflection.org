@@ -50,6 +50,7 @@ Here they are, in no particular order.
 
    Formally speaking, this translation between algebra and geometry is a sequence of tautologies.  It is easy to erase all traces of the doodling and present a completely algebraic argument.  But psychologically, it is revolutionary.
    For example, everyone's eyes lit up when the saw the Chinese remainder theorem like this:
+
    [[file:assets/Schemes_(as_opposed_to_varieties)/2026-12-09_09-48-57_screenshot.png]]
 
 There are also many downsides.  In no particular order:
@@ -61,7 +62,8 @@ There are also many downsides.  In no particular order:
    I could have chosen to work only with reduced schemes.
    This would have alleviated some of the concerns above.
    But then we would have lost pictures like these, which would have been a shame:
-      [[file:assets/Schemes_(as_opposed_to_varieties)/2026-12-09_10-12-52_screenshot.png]]
+
+   [[file:assets/Schemes_(as_opposed_to_varieties)/2026-12-09_10-12-52_screenshot.png]]
 
 2. *There is a risk of losing the geometry*.
    It is not just that algebra is /essential/ in the foundational constructions in schemes, it is also /sufficient/.
