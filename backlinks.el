@@ -75,10 +75,11 @@
       (insert " What links here?")
       (insert "\n")
       (insert ":PROPERTIES:\n")
+      (insert ":HTML_HEADLINE_CLASS: collapsible\n")
       (insert ":HTML_CONTAINER_CLASS: backlinks\n")
       (insert ":END:\n")
-      (insert "- ")
-      (insert (string-join backlinks "\n- ")))))
+      (insert "What links here: ")
+      (insert (string-join backlinks ", ")))))
 
 (defun add-backlinks-everywhere-from (directory)
   (goto-char (point-min))
