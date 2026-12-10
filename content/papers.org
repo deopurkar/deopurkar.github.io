@@ -5,7 +5,7 @@
 #+title: Papers and preprints
 #+DESCRIPTION: Papers and preprints of Anand Deopurkar, a mathematician specialising in algebraic geometry at the Australian National University.  Read about my papers and preprints, including abstracts.
 #+KEYWORDS: Papers, preprints, Anand Deopurkar, ANU, MSI
-#+options: H:1 num:0 toc:nil
+#+options: H:2 num:0 toc:nil
 
 Below is a roughly reverse chronological list of my papers and pre-prints, together with abstracts and sometimes other commentary. 
 

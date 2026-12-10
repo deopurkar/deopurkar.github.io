@@ -231,7 +231,7 @@ Backlinks
   .backlinks {
       margin-top: 2em;
       text-align: right;
-      h2 {
+      h2, h3, h4, h5 {
   	display: none;
       }
   }

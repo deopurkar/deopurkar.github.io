@@ -4,7 +4,7 @@
 #+title: Anand Deopurkar | Teaching
 #+DESCRIPTION: Courses taught by of Anand Deopurkar, a mathematician specialising in algebraic geometry at the Australian National University.  Read about my papers and preprints, including abstracts.
 #+KEYWORDS: Course, Teaching, Anand Deopurkar, ANU, MSI
-#+options: H:1 num:0 toc:nil
+#+options: H:2 num:0 toc:nil
 #+filetags: course
 
 Below is a roughly reverse chronological list of the courses I have taught with links to course websites and sometimes with other commentary. 

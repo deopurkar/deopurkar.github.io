@@ -95,7 +95,7 @@ Add backlinks from the directory as a new heading at the end of the buffer.
         (insert "\n")
         (previous-line)
         (insert (make-string (+ 1 level) ?\*)) 
-        (insert " What links here?")
+        (insert " Backlinks")
         (insert "\n")
         (insert ":PROPERTIES:\n")
         (insert ":HTML_HEADLINE_CLASS: collapsible\n")
