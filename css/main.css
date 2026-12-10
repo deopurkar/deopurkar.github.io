@@ -94,7 +94,8 @@ pre {
   background-color: #ebe9e4; }
 
 .backlinks {
-  margin-top: 2em; }
+  margin-top: 2em;
+  text-align: right; }
   .backlinks h2 {
     display: none; }
 
@@ -119,7 +120,7 @@ pre {
 footer {
   color: #303821;
   font-size: 80%;
-  margin-top: 2em;
+  margin-top: 3em;
   padding-top: 0.3em; }
 
 #preamble {
