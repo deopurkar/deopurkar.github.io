@@ -47,14 +47,18 @@
  - [[id:2c782b3b-758e-42ba-8c0a-d827cfb50f14][How to think about the Galois group]]
 :end:
 
-* What links here?
+* Backlinks
+:PROPERTIES:
+:HTML_CONTAINER_CLASS: backlinks
+:HTML_HEADLINE_CLASS: collapsible
+:END:
 
 #+begin_src emacs-lisp :exports results :results drawer
   (concat
-   " - "
+   "What links here: "
    (string-join 
     rest
-    "\n - "))
+    ", "))
 #+end_src
 
 #+RESULTS:
