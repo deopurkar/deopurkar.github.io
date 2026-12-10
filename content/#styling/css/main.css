@@ -93,6 +93,11 @@ pre {
   white-space: pre-wrap;
   background-color: #ebe9e4; }
 
+.backlinks {
+  margin-top: 2em; }
+  .backlinks h2 {
+    display: none; }
+
 #table-of-contents {
   padding-right: 1em;
   margin-right: 1em;

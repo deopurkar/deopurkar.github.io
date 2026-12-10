@@ -229,14 +229,9 @@ Pre-formatted text.
 Backlinks
 #+begin_src scss
   .backlinks {
-      margin-top: 1em;
-      border-top: 1px solid $writing-pop;
+      margin-top: 2em;
       h2 {
-  	border-bottom: none;
-  	display: inline;
-      }
-      ul, li {
-  	display: inline;
+  	display: none;
       }
   }
 #+end_src
