@@ -96,7 +96,7 @@ pre {
 .backlinks {
   margin-top: 2em;
   text-align: right; }
-  .backlinks h2 {
+  .backlinks h2, .backlinks h3, .backlinks h4, .backlinks h5 {
     display: none; }
 
 #table-of-contents {
