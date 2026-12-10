@@ -118,6 +118,7 @@ pre {
 
 .backlinks {
     margin-top: 2em;
+    
     h2 {
 	display: none;
     }
@@ -148,7 +149,6 @@ pre {
 
 footer {
     color: $writing;
-    border-top: 1px solid $writing-pop;
     font-size: 80%;
     margin-top:2em;
     padding-top:0.3em;
@@ -163,7 +163,6 @@ footer {
 }
 
 #postamble {
-    border-top: 1px solid $writing-pop;
     font-size: 80%;
     margin-top: 1em;
     text-align: right;
