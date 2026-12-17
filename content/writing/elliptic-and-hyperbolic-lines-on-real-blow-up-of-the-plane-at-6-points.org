@@ -68,6 +68,7 @@ There are always 12 of one kind and 15 of the other.
 #+attr_html: :width 100%
 [[file:assets/Figure_4.png]] 
 
-Here is the the [[file:realcubics.sage][sage code that produced the pictures]]. 
+Here is the the [[file:assets/realcubics.sage][sage code that produced the pictures]].
+In a terminal, type =sage realcubics.sage= and enjoy! 
 
 (Inspired by Liam Murray's honours thesis that I supervised with [[sveta:][Sveta Makarova]].)
