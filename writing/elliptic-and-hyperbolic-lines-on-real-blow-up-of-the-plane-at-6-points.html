@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2026-12-17 Thu 12:16 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Elliptic and hyperbolic lines on real blow-up of the plane at 6 points</title>
+<meta name="author" content="Anand Deopurkar" />
+<meta name="generator" content="Org Mode" />
+<link rel="stylesheet" href="/css/main.css"><script src="/js/collapsibility.js"></script>
+<script type="text/javascript" src="js/collapsibility.js"></script>
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<h1 class="title">Elliptic and hyperbolic lines on real blow-up of the plane at 6 points</h1>
+<div class="properties" id="org914b5e8">
+
+</div>
+
+<p>
+Every smooth cubic surface over the complex numbers contains 27 lines.
+Over the real numbers, the situation is more subtle.
+There may be fewer than 27 (real) lines, for the same reason that although a complex polynomial of degree \(n\) has \(n\) complex roots, a real polynomial of degree \(n\) may have fewer than \(n\) real roots. 
+More interestingly, the lines come in two types: elliptic and hyperbolic.
+</p>
+
+<p>
+The elliptic/hyperbolic distinction arises from a natural double cover associated with each line.
+Let \(X \subset \mathbf{P}^3\) be a (real) cubic surface and \(L \subset X\) a (real) line on it.
+The linear system of hyperplanes through \(L\) induces a linear system of degree 2 and rank 2 on \(X\)
+If \(H\) is a hyperplane containing \(L\), then \(H \cap X\) is the union of \(L\) and a conic \(C\); we want the linear system formed by these residual conics \(C\).
+Upon restriction to \(L\), this linear system induces a degree 2 map \(L \to \mathbf{P}^1\).
+Consider the map on real points \[L(\mathbf{R}) \cong S^1 \to \mathbf{P}^1(\mathbf{R}).\]
+There are two possible pictures for such a map:
+</p>
+
+
+<div id="orgd916ca3" class="figure">
+<p><img src="assets/2026-12-17_11-43-04_screenshot.png" alt="2026-12-17_11-43-04_screenshot.png" />
+</p>
+</div>
+
+<p>
+The first picture is a double covering space; he second picture is a map onto an interval.
+In the first picture, the ramification divisor of the map has no real points; in the second picture, it has two real points.
+The lines of the first kind are <i>hyperbolic</i>; the second kind are <i>elliptic</i>.
+</p>
+
+<p>
+Here is another interpretation of the distinction.
+In the pencil of quadrics \(C_t \cap L\), consider two nearby members \(C_1 \cap L\) and \(C_2 \cap L\).
+Each one is a pair of (real) points on \(L\).
+On \(L(\mathbf{R}) \cong S^1\), these pairs could be <i>interleaved</i> or <i>nested</i>.
+</p>
+
+
+<div id="orgb01e0ef" class="figure">
+<p><img src="assets/2026-12-17_11-47-47_screenshot.png" alt="2026-12-17_11-47-47_screenshot.png" />
+</p>
+</div>
+
+<p>
+If they are interleaved, you have a hyperbolic line; if they are nested, you have an elliptic line.
+</p>
+
+<p>
+Suppose \(X\) is the blow of 6 real points on \(\mathbf{P}^2\).
+Then all the 27 lines are real, and have a well-knows description as the exceptional divisors, proper transforms of lines joining pairs of points, and proper transforms of conics passing through all but one points.
+Which of these are hyperbolic and which are elliptic?
+The answer depends on the configuration.
+The easiest description is for the lines of the last kind: proper transforms of conics.
+Consider a conic \(Q\) that passes through the five points and not the sixth point \(p\).
+In this case, it is not hard to see that the degree 2 cover \(Q \to \mathbf{P}^1\) described above is just the projection through \(p\).
+This is hyperbolic if \(p\) is <i>inside</i> \(Q\); elliptic if \(p\) is <i>outside</i> \(Q\).
+</p>
+
+
+<div id="orgdd8927b" class="figure">
+<p><img src="assets/2026-12-17_11-52-56_screenshot.png" alt="2026-12-17_11-52-56_screenshot.png" />
+</p>
+</div>
+
+<p>
+For a quadric \(Q \subset \mathbf{P}^2_{\mathbf{R}}\) (with real points), there is an inside/outside distinction in the two connected components of \(\mathbf{P}^2(\mathbf{R}) - Q(\mathbf{R})\).
+For example, only one of the connected components contains entire lines; that&rsquo;s the outside. 
+</p>
+
+<p>
+Here are some pictures of the 27 lines on real blow-ups colour coded by elliptic (red) and hyperbolic (blue).
+There are always 12 of one kind and 15 of the other.
+</p>
+
+
+<div id="orgd4c08e7" class="figure">
+<p><img src="assets/Figure_1.png" alt="Figure_1.png" /> 
+</p>
+</div>
+
+
+<div id="orgcbadf7b" class="figure">
+<p><img src="assets/Figure_2.png" alt="Figure_2.png" /> 
+</p>
+</div>
+
+
+<div id="org0d29483" class="figure">
+<p><img src="assets/Figure_3.png" alt="Figure_3.png" /> 
+</p>
+</div>
+
+
+<div id="orgb5fad47" class="figure">
+<p><img src="assets/Figure_4.png" alt="Figure_4.png" /> 
+</p>
+</div>
+
+<p>
+Here is the the <a href="realcubics.sage">sage code that produced the pictures</a>. 
+</p>
+
+<p>
+(Inspired by Liam Murray&rsquo;s honours thesis that I supervised with <a href="https://sites.google.com/view/murmuno/">Sveta Makarova</a>.)
+</p>
+<div id="outline-container-org52ca919" class="outline-2 backlinks">
+<h2 id="org52ca919" class="collapsible">What links here?</h2>
+<div class="outline-text-2" id="text-org52ca919">
+<p>
+What links here: <a href="../expository.html#ID-05f9493f-833e-4f64-a2b5-321a11c91a3b">Expository writing and talks</a>, <a href="../index.html#ID-d990bcc9-227c-4e82-9e93-512139e14f45">Home</a>
+</p>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+Created by <a href="mailto:anand.deopurkar@anu.edu.au">Anand Deopurkar</a> using <a href="https://www.gnu.org/software/emacs/">Emacs</a> 31.1 (<a href="https://orgmode.org">Org</a> mode 9.8.7).  <a href="https://github.com/deopurkar/deopurkar.github.io">Last modified</a>: 2026-12-17 Thu 12:16.
+</div>
+</body>
+</html>
