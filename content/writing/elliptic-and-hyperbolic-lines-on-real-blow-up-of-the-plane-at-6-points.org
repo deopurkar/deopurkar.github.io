@@ -56,16 +56,16 @@ For example, only one of the connected components contains entire lines; that's 
 Here are some pictures of the 27 lines on real blow-ups colour coded by elliptic (red) and hyperbolic (blue).
 There are always 12 of one kind and 15 of the other.
 
-#+attr_html: :width 70%
+#+attr_html: :width 100%
 [[file:assets/Figure_1.png]] 
 
-#+attr_html: :width 70%
+#+attr_html: :width 100%
 [[file:assets/Figure_2.png]] 
 
-#+attr_html: :width 50%
+#+attr_html: :width 100%
 [[file:assets/Figure_3.png]] 
 
-#+attr_html: :width 70%
+#+attr_html: :width 100%
 [[file:assets/Figure_4.png]] 
 
 Here is the the [[file:realcubics.sage][sage code that produced the pictures]]. 
