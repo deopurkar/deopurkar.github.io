@@ -21,6 +21,7 @@ Upon restriction to \(L\), this linear system induces a degree 2 map \(L \to \ma
 Consider the map on real points \[L(\mathbf{R}) \cong S^1 \to \mathbf{P}^1(\mathbf{R}).\]
 There are two possible pictures for such a map:
 
+#+attr_html: :width 50%
 [[file:assets/2026-12-17_11-43-04_screenshot.png]]
 
 The first picture is a double covering space; he second picture is a map onto an interval.
@@ -32,6 +33,7 @@ In the pencil of quadrics \(C_t \cap L\), consider two nearby members \(C_1 \cap
 Each one is a pair of (real) points on \(L\).
 On \(L(\mathbf{R}) \cong S^1\), these pairs could be /interleaved/ or /nested/.
 
+#+attr_html: :width 60%
 [[file:assets/2026-12-17_11-47-47_screenshot.png]]
 
 If they are interleaved, you have a hyperbolic line; if they are nested, you have an elliptic line.
@@ -45,6 +47,7 @@ Consider a conic \(Q\) that passes through the five points and not the sixth poi
 In this case, it is not hard to see that the degree 2 cover \(Q \to \mathbf{P}^1\) described above is just the projection through \(p\).
 This is hyperbolic if \(p\) is /inside/ \(Q\); elliptic if \(p\) is /outside/ \(Q\).
 
+#+attr_html: :width 70%
 [[file:assets/2026-12-17_11-52-56_screenshot.png]]
 
 For a quadric \(Q \subset \mathbf{P}^2_{\mathbf{R}}\) (with real points), there is an inside/outside distinction in the two connected components of \(\mathbf{P}^2(\mathbf{R}) - Q(\mathbf{R})\).
@@ -53,12 +56,16 @@ For example, only one of the connected components contains entire lines; that's 
 Here are some pictures of the 27 lines on real blow-ups colour coded by elliptic (red) and hyperbolic (blue).
 There are always 12 of one kind and 15 of the other.
 
+#+attr_html: :width 70%
 [[file:assets/Figure_1.png]] 
 
+#+attr_html: :width 70%
 [[file:assets/Figure_2.png]] 
 
+#+attr_html: :width 50%
 [[file:assets/Figure_3.png]] 
 
+#+attr_html: :width 70%
 [[file:assets/Figure_4.png]] 
 
 Here is the the [[file:realcubics.sage][sage code that produced the pictures]]. 

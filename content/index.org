@@ -43,10 +43,11 @@ If you are thinking of doing a PhD with me, please read this [[id:1a667b02-c72c-
 
 ** Upcoming travel
 *** Sydney (February 2027) for the Forum on Artin and Coxeter groups: Examples and Theory
+*** Taipei (March 2027)
 ** ... [[id:6580b2b4-26bc-4483-a674-3fd5385bb1ad][more "now" items from the past]].
 
 * Writing 
-Some of [[id:05f9493f-833e-4f64-a2b5-321a11c91a3b][my expository writing or talks]]:
+Some expository miscellany:
 
 #+begin_src elisp :exports results :results value raw drawer
   (string-join
