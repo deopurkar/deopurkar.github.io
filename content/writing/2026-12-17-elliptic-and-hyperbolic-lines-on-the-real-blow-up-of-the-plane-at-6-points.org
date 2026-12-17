@@ -3,8 +3,9 @@
 :ID:       8508cc2d-d674-46ae-9525-93c799ef9e98
 :labels:   [[id:05f9493f-833e-4f64-a2b5-321a11c91a3b][expository]]
 :END:
-#+title: Elliptic and hyperbolic lines on real blow-up of the plane at 6 points
+#+title: Elliptic and hyperbolic lines on the real blow-up of the plane at 6 points
 #+author: Anand Deopurkar
+#+date: 2026-12-17
 #+filetags: expository highlight
 #+setupfile: ../#setup.org
 
