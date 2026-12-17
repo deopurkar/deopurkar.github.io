@@ -1,0 +1,66 @@
+# Created 2026-12-17 Thu 12:01
+:PROPERTIES:
+:ID:       8508cc2d-d674-46ae-9525-93c799ef9e98
+:labels:   [[id:05f9493f-833e-4f64-a2b5-321a11c91a3b][expository]]
+:END:
+#+title: Elliptic and hyperbolic lines on real blow-up of the plane at 6 points
+#+author: Anand Deopurkar
+#+filetags: expository highlight
+#+setupfile: ../#setup.org
+
+Every smooth cubic surface over the complex numbers contains 27 lines.
+Over the real numbers, the situation is more subtle.
+There may be fewer than 27 (real) lines, for the same reason that although a complex polynomial of degree \(n\) has \(n\) complex roots, a real polynomial of degree \(n\) may have fewer than \(n\) real roots. 
+More interestingly, the lines come in two types: elliptic and hyperbolic.
+
+The elliptic/hyperbolic distinction arises from a natural double cover associated with each line.
+Let \(X \subset \mathbf{P}^3\) be a (real) cubic surface and \(L \subset X\) a (real) line on it.
+The linear system of hyperplanes through \(L\) induces a linear system of degree 2 and rank 2 on \(X\)
+If \(H\) is a hyperplane containing \(L\), then \(H \cap X\) is the union of \(L\) and a conic \(C\); we want the linear system formed by these residual conics \(C\).
+Upon restriction to \(L\), this linear system induces a degree 2 map \(L \to \mathbf{P}^1\).
+Consider the map on real points \[L(\mathbf{R}) \cong S^1 \to \mathbf{P}^1(\mathbf{R}).\]
+There are two possible pictures for such a map:
+
+[[file:assets/2026-12-17_11-43-04_screenshot.png]]
+
+The first picture is a double covering space; he second picture is a map onto an interval.
+In the first picture, the ramification divisor of the map has no real points; in the second picture, it has two real points.
+The lines of the first kind are /hyperbolic/; the second kind are /elliptic/.
+
+Here is another interpretation of the distinction.
+In the pencil of quadrics \(C_t \cap L\), consider two nearby members \(C_1 \cap L\) and \(C_2 \cap L\).
+Each one is a pair of (real) points on \(L\).
+On \(L(\mathbf{R}) \cong S^1\), these pairs could be /interleaved/ or /nested/.
+
+[[file:assets/2026-12-17_11-47-47_screenshot.png]]
+
+If they are interleaved, you have a hyperbolic line; if they are nested, you have an elliptic line.
+
+Suppose \(X\) is the blow of 6 real points on \(\mathbf{P}^2\).
+Then all the 27 lines are real, and have a well-knows description as the exceptional divisors, proper transforms of lines joining pairs of points, and proper transforms of conics passing through all but one points.
+Which of these are hyperbolic and which are elliptic?
+The answer depends on the configuration.
+The easiest description is for the lines of the last kind: proper transforms of conics.
+Consider a conic \(Q\) that passes through the five points and not the sixth point \(p\).
+In this case, it is not hard to see that the degree 2 cover \(Q \to \mathbf{P}^1\) described above is just the projection through \(p\).
+This is hyperbolic if \(p\) is /inside/ \(Q\); elliptic if \(p\) is /outside/ \(Q\).
+
+[[file:assets/2026-12-17_11-52-56_screenshot.png]]
+
+For a quadric \(Q \subset \mathbf{P}^2_{\mathbf{R}}\) (with real points), there is an inside/outside distinction in the two connected components of \(\mathbf{P}^2(\mathbf{R}) - Q(\mathbf{R})\).
+For example, only one of the connected components contains entire lines; that's the outside. 
+
+Here are some pictures of the 27 lines on real blow-ups colour coded by elliptic (red) and hyperbolic (blue).
+There are always 12 of one kind and 15 of the other.
+
+[[file:assets/Figure_1.png]] 
+
+[[file:assets/Figure_2.png]] 
+
+[[file:assets/Figure_3.png]] 
+
+[[file:assets/Figure_4.png]] 
+
+Here is the the [[file:realcubics.sage][sage code that produced the pictures]]. 
+
+(Inspired by Liam Murray's honours thesis that I supervised with [[sveta:][Sveta Makarova]].)
