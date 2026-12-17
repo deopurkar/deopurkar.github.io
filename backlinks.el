@@ -60,7 +60,9 @@
 	     	 (sort files 
 		       :key
 		       (lambda (file)
-			 (time-convert (f-modification-time file)))
+			 (time-convert
+			  (file-attribute-modification-time
+			   (file-attributes file))))
 		       :reverse t)
 	       files)))))
 
