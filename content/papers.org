@@ -48,8 +48,8 @@ The key question is---how general is this phenomenon?  We expect something simil
 
 * The arithmetic and geometry of branched coverings: theorems of Belyi and Darmon--Granville :expository:preprint:highlight:
 :PROPERTIES:
-:where: Pre-print
-:when:     2025
+:where: Contemporary mathematics
+:when:     2026
 :links: [[file:papers/arithmetic_covers.pdf][pdf]]
 :ID:       9efcc78f-db58-4c06-a73a-405566487ca4
 :comments: expository
@@ -429,5 +429,5 @@ This is the minor thesis I wrote as a PhD student at Harvard.  It is an expositi
 :end:
 
 #+begin_abstract
-. We study the process of normalization of affine algebraic varieties and an algorithm to carry it out. We illustrate the application of normalization to the problem of resolution of singularities by proving that normal varieties are regular in codimension 1. 
+We study the process of normalization of affine algebraic varieties and an algorithm to carry it out. We illustrate the application of normalization to the problem of resolution of singularities by proving that normal varieties are regular in codimension 1. 
 #+end_abstract

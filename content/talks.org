@@ -143,7 +143,7 @@ Fix a polynomial $P$. How complicated is the set of all polynomials obtained fro
 
 This talk was based on [[id:b1ba9384-4b6a-47b1-888c-61cc0c828493][Equivariant classes of orbits in GL(2)-representations]] and [[id:aa908035-6504-4bd7-8a1d-aecf14f07383][A universal formula for counting cubic surfaces]]. 
 
-* The work of Maryam Mirzakhani                              :talk:highlight:
+* The work of Maryam Mirzakhani                              :talk:
 :properties:
 :venue:  Women in mathematics day, Australian National University
 :where:    Canberra, Australia
@@ -533,7 +533,7 @@ This talk was based on
 This talk was based on
 [[id:4b773769-0ca6-42a8-a8e6-309dd23ffa5c][Vector bundles and finite covers]].
 
-* The work of Caucher Birkar                      :expository:talk:highlight:
+* The work of Caucher Birkar                      :expository:talk:
 :properties:
 :venue:     Fields medal colloquium, Australian National University
 :where:    Canberra, Australia
@@ -558,7 +558,7 @@ This was an expository talk in the Fields Medal Colloquium in our department.  W
 This talk was based on
 [[id:f7400180-00b7-4b54-a902-8941b3bd3823][Stable log surfaces, admissible covers, and canonical curves of genus 4]]. 
 
-* How to count using (co)homology                            :talk:highlight:
+* How to count using (co)homology                            :talk:
 :properties:
 :venue: Tata Institute of Fundamental Research
 :where:    Mumbai, India

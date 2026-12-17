@@ -1,7 +1,9 @@
 :PROPERTIES:
 :ID:       55676a06-0dce-450e-87bb-63da1e6af73c
+:labels: [[id:05f9493f-833e-4f64-a2b5-321a11c91a3b][expository]]
 :END:
 #+title: Teaching /Schemes/ as a first course in algebraic geometry
+#+filetags: expository highlight
 
 In the second semester of 2026, I taught /Schemes/ as a first course in algebraic geometry to a cohort of 15 bright advanced undergraduate and masters students at ANU.  It was an experiment; I think a successful one; and I would do it again. I enjoyed it immensely. 
 
@@ -50,7 +52,8 @@ Here they are, in no particular order.
 
    Formally speaking, this translation between algebra and geometry is a sequence of tautologies.  It is easy to erase all traces of the doodling and present a completely algebraic argument.  But psychologically, it is revolutionary.
    For example, everyone's eyes lit up when the saw the Chinese remainder theorem like this:
-
+   
+   #+attr_html: :width 50%
    [[file:assets/Schemes_(as_opposed_to_varieties)/2026-12-09_09-48-57_screenshot.png]]
 
 There are also many downsides.  In no particular order:
@@ -63,6 +66,7 @@ There are also many downsides.  In no particular order:
    This would have alleviated some of the concerns above.
    But then we would have lost pictures like these, which would have been a shame:
 
+   #+attr_html: :width 50%
    [[file:assets/Schemes_(as_opposed_to_varieties)/2026-12-09_10-12-52_screenshot.png]]
 
 2. *There is a risk of losing the geometry*.

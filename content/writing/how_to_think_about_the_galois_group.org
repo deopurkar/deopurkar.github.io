@@ -4,7 +4,7 @@
 :END:
 #+title: How to think about the Galois group
 #+property: header-args :eval never-export
-#+filetags: expository
+#+filetags: expository highlight
 #+options: H:4
 (I wrote this for my students in [[id:d0fccab1-f7d2-415d-83bf-847772c6112c][2026 Algebra 2]]). 
 
