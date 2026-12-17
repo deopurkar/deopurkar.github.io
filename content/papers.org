@@ -46,7 +46,7 @@ This phenomenon is very much related to our construction in the [[id:7ee039fe-46
 
 The key question is---how general is this phenomenon?  We expect something similar for 2-CY categories of more general graphs.  But should we expect something even beyond?   
 
-* The arithmetic and geometry of branched coverings: theorems of Belyi and Darmon--Granville :expository:preprint:highlight:
+* The arithmetic and geometry of branched coverings: theorems of Belyi and Darmon--Granville :expository:preprint:
 :PROPERTIES:
 :where: Contemporary mathematics
 :when:     2026

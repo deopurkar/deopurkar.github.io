@@ -43,7 +43,7 @@
 	   )))
       links)))
 
-(defun scan-dir-for-id (id dir &optional pp-function reverse)
+(defun scan-dir-for-id (id dir &optional pp-function sort-fn)
   (apply
    #'append 
    (mapcar (lambda (file)
@@ -56,9 +56,16 @@
 		       (zero-or-more anything)
 		       ".org"
 		       string-end))))
-	     (if reverse
-		 (reverse files)
+	     (if sort-fn
+		 (funcall sort-fn files)
 	       files)))))
+
+(defun chronological-sort-files (files &optional reverse)
+  (sort files
+	:key
+	(lambda (filename)
+	  (file-name-nondirectory filename))
+	:reverse reverse))
 
 (defun add-backlinks-from (directory)
   (when-let*
